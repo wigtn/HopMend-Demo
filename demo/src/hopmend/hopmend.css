@@ -610,6 +610,8 @@ body:has(.hm-app[data-theme="dark"]) {
   .hm-chain-card { padding: var(--hm-s3) var(--hm-s4); }
   .hm-hop button { min-width: 84px; }
   .hm-path-compact .hm-hop-static { min-width: 64px; }
+  /* a long note ("mention boundary error") takes two lines, so that the hop stays beside the entity before it */
+  .hm-hop-note { white-space: normal; max-width: 9em; text-align: center; line-height: 1.3; }
   .hm-filter-end { margin-left: 0; }
   .hm-words th { width: 40%; }
   .hm-reach-table td:last-child { display: none; }

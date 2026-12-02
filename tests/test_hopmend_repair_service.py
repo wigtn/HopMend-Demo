@@ -265,6 +265,32 @@ class Idempotency(Base):
         b = self.svc.revert_commit(ev, None, rp["preview_hash"], "kr")
         self.assertEqual(a, b)
 
+    def test_a_retry_of_a_response_stored_without_state_hash_before_gets_it_from_the_ledger(self):
+        pv = self.svc.preview(["pr-r2-001"])
+        a = self.svc.commit(["pr-r2-001"], pv["preview_hash"], "ka")
+        rp = self.svc.revert_preview(a["event_id"])
+        r = self.svc.revert_commit(a["event_id"], None, rp["preview_hash"], "kr")
+        stored = {}
+        for n in ("op-001", "op-002"):                   # rewrite both records in the format of the previous version
+            d = self.out / n
+            rec = json.loads((d / "idempotency.json").read_text())
+            del rec["response"]["state_hash_before"]
+            text = json.dumps(rec, sort_keys=True) + "\n"
+            (d / "idempotency.json").write_text(text)
+            comp = json.loads((d / "complete.json").read_text())
+            comp["files"]["idempotency.json"] = C.sha256_hex(text.encode("utf-8"))
+            (d / "complete.json").write_text(json.dumps(comp, sort_keys=True, indent=1) + "\n")
+            stored[n] = text
+        again = self.make()                              # restart
+        revision, current = again.revision(), again.state_hash()
+        self.assertEqual(again.commit(["pr-r2-001"], pv["preview_hash"], "ka"), a)
+        self.assertEqual(again.revert_commit(a["event_id"], None, rp["preview_hash"], "kr"), r)
+        self.assertEqual((a["state_hash_before"], r["state_hash_before"]), (self.svc.base_hash, a["state_hash_after"]))
+        self.assertEqual((again.revision(), again.state_hash()), (revision, current))   # no new event
+        self.assertEqual(sorted(p.name for p in self.out.iterdir() if not p.name.startswith(".")), ["op-001", "op-002"])
+        for n, text in stored.items():                   # the stored files are not rewritten
+            self.assertEqual((self.out / n / "idempotency.json").read_text(), text)
+
 
 class Durability(Base):
     def test_restart_recovers_completed_events(self):
@@ -432,6 +458,149 @@ class RevertBinding(Base):
         rp = self.svc.revert_preview(evid, [ev["edit_ids"][1]])
         self.svc.revert_commit(evid, [ev["edit_ids"][1]], rp["preview_hash"], "k3")
         self.assertEqual(self.svc.proposal_status("pr-r1-001"), "REVERTED")
+
+
+class RevertTargetsTheEvent(Base):
+    """An edit id is a hash of the edit's content, so two proposals that make the same change share edit ids. A revert is
+    bound to the event id it names: only that event's edits, and only the reverts of that event, decide what it undoes."""
+
+    def with_proposals(self, *extra):
+        """A service whose sample also holds `extra` = (new proposal id, proposal copied from, edits or None to keep them)."""
+        import copy
+        sample = copy.deepcopy(self.sample)
+        by_id = {p["proposal_id"]: p for p in sample.proposals}
+        for new_id, src, edits in extra:
+            p = copy.deepcopy(by_id[src])
+            p["proposal_id"] = new_id
+            if edits is not None:
+                p["edits"] = edits
+            sample.proposals.append(p)
+        self.sample, self.out = sample, Path(self.tmp.name) / "operator_out_twins"
+        self.svc = self.make()
+
+    def revert(self, event_id, key, edit_ids=None):
+        rp = self.svc.revert_preview(event_id, edit_ids)
+        return self.svc.revert_commit(event_id, edit_ids, rp["preview_hash"], key)
+
+    def commit_row(self, event_id):
+        return next(a for a in self.svc.audit if a["event_id"] == event_id and a["op"] == "COMMIT")
+
+    def test_a_second_proposal_with_the_same_relation_is_reverted_after_the_first_was_reverted(self):
+        self.with_proposals(("pr-r2-001-twin", "pr-r2-001", None))
+        base = self.svc.state_hash()
+        a = self.apply("pr-r2-001", "k1")
+        self.revert(a["event_id"], "k2")
+        b = self.apply("pr-r2-001-twin", "k3")                       # the same relation, applied again by another proposal
+        self.assertTrue(self.connected("syn-001"))
+        self.assertNotEqual(a["event_id"], b["event_id"])
+        self.assertEqual(self.commit_row(a["event_id"])["edit_ids"], self.commit_row(b["event_id"])["edit_ids"])
+        rp = self.svc.revert_preview(b["event_id"])
+        self.assertEqual(rp["state_hash_before"], self.svc.state_hash())
+        self.assertEqual(rp["state_hash_after"], base)
+        r = self.svc.revert_commit(b["event_id"], None, rp["preview_hash"], "k4")
+        self.assertEqual(self.svc.state_hash(), base)
+        self.assertFalse(self.connected("syn-001"))
+        last = self.svc.snapshot()["events"][-1]
+        self.assertEqual((last["event_id"], last["kind"], last["reverts_event_id"], last["proposal_id"]),
+                         (r["event_id"], "REVERT", b["event_id"], "pr-r2-001-twin"))
+        self.assertEqual(self.svc.proposal_status("pr-r2-001"), "REVERTED")
+        self.assertEqual(self.svc.proposal_status("pr-r2-001-twin"), "REVERTED")
+        for ev in (a["event_id"], b["event_id"]):                    # each event is reverted once, by its own id
+            with self.assertRaises(ServiceError) as cm:
+                self.svc.revert_preview(ev)
+            self.assertEqual(cm.exception.code, "BAD_TRANSITION")
+
+    def test_the_first_event_stays_reverted_while_the_second_is_in_effect(self):
+        self.with_proposals(("pr-r2-001-twin", "pr-r2-001", None))
+        a = self.apply("pr-r2-001", "k1")
+        self.revert(a["event_id"], "k2")
+        self.apply("pr-r2-001-twin", "k3")
+        applied = self.svc.state_hash()
+        with self.assertRaises(ServiceError) as cm:                  # reverting the first event again must not undo the second
+            self.svc.revert_preview(a["event_id"])
+        self.assertEqual(cm.exception.code, "BAD_TRANSITION")
+        self.assertEqual(self.svc.state_hash(), applied)
+        self.assertTrue(self.connected("syn-001"))
+        self.assertEqual(self.svc.proposal_status("pr-r2-001-twin"), "APPLIED")
+
+    def test_a_restarted_service_reverts_the_second_proposal(self):
+        self.with_proposals(("pr-r2-001-twin", "pr-r2-001", None))
+        base = self.svc.state_hash()
+        a = self.apply("pr-r2-001", "k1")
+        self.revert(a["event_id"], "k2")
+        b = self.apply("pr-r2-001-twin", "k3")
+        self.svc = self.make()                                       # a new instance recovers the three events from disk
+        self.revert(b["event_id"], "k4")
+        self.assertEqual(self.svc.state_hash(), base)
+
+    def test_a_merge_made_again_by_another_proposal_reverts_one_edit_at_a_time(self):
+        self.with_proposals(("pr-r1-001-twin", "pr-r1-001", None))
+        base = self.svc.state_hash()
+        a = self.apply("pr-r1-001", "k1")
+        self.revert(a["event_id"], "k2")
+        b = self.apply("pr-r1-001-twin", "k3")
+        self.assertTrue(self.connected("syn-003"))
+        one, rest = self.commit_row(b["event_id"])["edit_ids"]
+        self.revert(b["event_id"], "k4", [one])
+        self.assertEqual(self.svc.proposal_status("pr-r1-001-twin"), "PARTIALLY_REVERTED")
+        self.revert(b["event_id"], "k5", [rest])
+        self.assertEqual(self.svc.proposal_status("pr-r1-001-twin"), "REVERTED")
+        self.assertEqual(self.svc.proposal_status("pr-r1-001"), "REVERTED")
+        self.assertEqual(self.svc.state_hash(), base)
+
+    def back_edits(self):
+        """RELINK edits that move the merged mentions back to the node they start on."""
+        cur = self.svc.state.current_assignments()
+        edits = next(p for p in self.sample.proposals if p["proposal_id"] == "pr-r1-001")["edits"]
+        return [{"op": "RELINK", "mention_id": e["mention_id"], "node_id": cur[e["mention_id"]]} for e in edits]
+
+    def test_the_later_of_two_applied_events_with_the_same_edits_reverts_alone(self):
+        self.with_proposals(("pr-r1-001-twin", "pr-r1-001", None), ("pr-r1-back", "pr-r1-001", self.back_edits()))
+        self.apply("pr-r1-001", "k1")
+        back = self.apply("pr-r1-back", "k2")
+        after_back = self.svc.state_hash()
+        self.assertEqual(after_back, back["state_hash_after"])
+        b = self.apply("pr-r1-001-twin", "k3")
+        self.revert(b["event_id"], "k4")                             # undoes the twin's moves only
+        self.assertEqual(self.svc.state_hash(), after_back)
+        self.assertEqual(self.svc.proposal_status("pr-r1-001"), "APPLIED")
+        self.assertEqual(self.svc.proposal_status("pr-r1-001-twin"), "REVERTED")
+
+    def test_a_row_set_back_to_its_value_by_later_events_is_still_a_revert_conflict(self):
+        # A -> B -> A on the same mentions: the values match the first event's result again, but two later events wrote them
+        self.with_proposals(("pr-r1-001-twin", "pr-r1-001", None), ("pr-r1-back", "pr-r1-001", self.back_edits()))
+        a = self.apply("pr-r1-001", "k1")
+        self.apply("pr-r1-back", "k2")
+        self.apply("pr-r1-001-twin", "k3")
+        now = self.svc.state_hash()
+        with self.assertRaises(ServiceError) as cm:
+            self.svc.revert_preview(a["event_id"])
+        self.assertEqual(cm.exception.code, "REVERT_CONFLICT")
+        self.assertEqual(self.svc.state_hash(), now)
+
+    def test_an_edge_deprecated_and_restored_later_is_a_revert_conflict_for_the_event_that_added_it(self):
+        target = next(p for p in self.sample.proposals if p["proposal_id"] == "pr-r2-001")["edits"][0]["edge"]["edge_id"]
+        self.with_proposals(("pr-dep", "pr-r2-001", [{"op": "DEPRECATE", "target": target}]),
+                            ("pr-res", "pr-r2-001", [{"op": "RESTORE", "target": target}]))
+        a = self.apply("pr-r2-001", "k1")
+        self.apply("pr-dep", "k2")
+        self.apply("pr-res", "k3")
+        now = self.svc.state_hash()
+        with self.assertRaises(ServiceError) as cm:
+            self.svc.revert_preview(a["event_id"])
+        self.assertEqual(cm.exception.code, "REVERT_CONFLICT")
+        self.assertEqual(self.svc.state_hash(), now)
+        self.assertTrue(self.connected("syn-001"))
+
+    def test_a_later_change_that_was_reverted_does_not_block_the_earlier_event(self):
+        target = next(p for p in self.sample.proposals if p["proposal_id"] == "pr-r2-001")["edits"][0]["edge"]["edge_id"]
+        self.with_proposals(("pr-dep", "pr-r2-001", [{"op": "DEPRECATE", "target": target}]))
+        base = self.svc.state_hash()
+        a = self.apply("pr-r2-001", "k1")
+        d = self.apply("pr-dep", "k2")
+        self.revert(d["event_id"], "k3")
+        self.revert(a["event_id"], "k4")
+        self.assertEqual(self.svc.state_hash(), base)
 
 
 class AuditorAgreement(Base):

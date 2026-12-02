@@ -10,7 +10,9 @@ The core validates, seals and inverts edits on an in-memory State. This service 
 * idempotent retries (key scope = operation + key, request fingerprint = SHA-256 of the canonical body, the stored
   response is replayed before the CAS), written inside the event so they are atomic with it;
 * M0 rules: one proposal per request, a proposal's whole edit list sealed in one preview, apply -> revert with re-apply
-  refused, only HUMAN_ONLY proposals, one RELINK per mention.
+  refused, only HUMAN_ONLY proposals, one RELINK per mention;
+* a revert names its event id: it is computed from that event and that event's reverts only, and it is refused when a
+  row it would undo was last written by another event still in effect.
 After a published event nothing is trusted from memory: the state is reloaded from disk; if that fails the instance
 refuses further writes (RESULT_UNCERTAIN). $0, no network.
 """
@@ -110,6 +112,13 @@ class Evaluator:
                           "a_nodes": h["a_nodes"], "b_nodes": h["b_nodes"]} for h in res["hops"]],
                 "bridges": [{k: b[k] for k in ("left", "right", "entity", "state")} for b in res["bridges"]],
                 "reach": res["reach"], "reach_basis": "computed"}
+
+
+def _event_id(audit_row: dict, kind: str, target: str) -> str:
+    """The id an event is stored under. The core's id hashes the sealed preview and a timestamp in seconds, so two events with the same
+    changes in one second (the same relation applied by two proposals, or their reverts) would share it. The stored id also binds the
+    proposal (commit) or the event it reverts (revert); ids already on disk are read as stored."""
+    return sha(["hopmend-event", kind, audit_row["event_id"], target])
 
 
 def _now() -> str:
@@ -414,10 +423,13 @@ class RepairService:
             snap.audit.extend(rows)
             snap.events.append({"event_id": led["event_id"], "kind": en["kind"], "proposal_id": en["proposal_id"],
                                 "at": en["at"], "edit_ids": en["edit_ids"], "reverts_event_id": en["reverts_event_id"],
-                                "state_hash_after": en["state_hash_after"], "paths_before": led["paths_before"],
+                                "state_hash_before": en["state_hash_before"], "state_hash_after": en["state_hash_after"],
+                                "paths_before": led["paths_before"],
                                 "paths_after": led["paths_after"], "generator_id": en["generator_id"]})
             if (d / "idempotency.json").is_file():
                 rec = json.loads((d / "idempotency.json").read_text())
+                if "state_hash_before" not in rec["response"]:   # stored before responses carried it: filled in memory from this event's ledger
+                    rec["response"] = {**rec["response"], "state_hash_before": en["state_hash_before"]}
                 snap.idem[(rec["scope"], rec["key"])] = rec
             snap.last_seq = n
         return snap
@@ -579,13 +591,14 @@ class RepairService:
                 new_state, audit_row = TX.commit(self.state, plan["sealed"], plan["edits"], actor=actor, at=self.clock())
             except StateError as e:
                 raise _map(e)
+            audit_row = {**audit_row, "event_id": _event_id(audit_row, "commit", plan["proposal_id"])}
             qids = {t["qid"] for t in plan["targets"]}
             entry = {"proposal_id": plan["proposal_id"], "edit_ids": audit_row["edit_ids"],
                      "state_hash_before": audit_row["state_hash_before"], "state_hash_after": audit_row["state_hash_after"],
                      "preview_hash": audit_row["preview_hash"], "actor": actor, "at": audit_row["at"], "kind": "COMMIT",
                      "reverts_event_id": None, "generator_id": plan["proposal"]["generator"]["generator_id"]}
             resp = {"event_id": audit_row["event_id"], "proposal_id": plan["proposal_id"],
-                    "state_hash_after": audit_row["state_hash_after"]}
+                    "state_hash_before": audit_row["state_hash_before"], "state_hash_after": audit_row["state_hash_after"]}
             idem = {"scope": scope, "key": idempotency_key, "fingerprint": fp, "response": resp}
             self._publish_and_reload(audit_row, entry, self._paths(self.state, qids), self._paths(new_state, qids), new_state, idem)
             return resp
@@ -611,13 +624,42 @@ class RepairService:
         """The preview hash of a revert binds the core's seal to the event and the chosen edits."""
         return sha(["hopmend-revert", tx_hash, event_id, sorted(ids)])
 
+    def _revert_log(self, ev: dict) -> list[dict]:
+        """The audit rows a revert of one event is computed from: its COMMIT row and the REVERT rows of that same event.
+        An edit id is a hash of the edit's content, so another event that made the same change carries the same ids; with
+        the whole log, that event's commit or revert would decide this revert (ALREADY_REVERTED, REVERT_CONFLICT)."""
+        mine = {e["event_id"] for e in self.events if e["kind"] == "REVERT" and e["reverts_event_id"] == ev["event_id"]}
+        return [ev] + [a for a in self.audit if a["op"] == "REVERT" and a["event_id"] in mine]
+
+    def _check_last_writer(self, event_id: str, changes: list[dict]) -> None:
+        """REVERT_CONFLICT when a row the revert would undo was last written by another event that is still in effect. The
+        core compares values only, so a row that later events changed and set back to the same value passes its check."""
+        owners: dict[tuple, list[str]] = {}
+        for a, e in zip(self.audit, self.events):   # one audit row per event, in event order
+            for ch in a["changes"]:
+                k = (ch["table"], ch["key"])
+                if e["kind"] == "COMMIT":
+                    owners.setdefault(k, []).append(e["event_id"])
+                elif e["reverts_event_id"] in owners.get(k, ()):
+                    owners[k].remove(e["reverts_event_id"])
+        for ch in changes:
+            last = owners.get((ch["table"], ch["key"]))
+            if last and last[-1] != event_id:
+                raise ServiceError("REVERT_CONFLICT", f"{ch['table']} {ch['key']} was changed by a later event")
+
+    def _seal_revert(self, ev: dict, ids: list[str]) -> tuple[list[dict], dict]:
+        log = self._revert_log(ev)
+        try:
+            sealed = TX.preview_revert(self.state, log, ids)
+        except StateError as e:
+            raise _map(e)
+        self._check_last_writer(ev["event_id"], sealed["changes"])
+        return log, sealed
+
     def revert_preview(self, event_id: str, edit_ids: list[str] | None = None) -> dict:
         with self.lock:
-            _, ids = self._revert_ids(event_id, edit_ids)
-            try:
-                sealed = TX.preview_revert(self.state, self.audit, ids)
-            except StateError as e:
-                raise _map(e)
+            ev, ids = self._revert_ids(event_id, edit_ids)
+            _, sealed = self._seal_revert(ev, ids)
             return {"preview_hash": self._revert_hash(sealed["preview_hash"], event_id, ids),
                     "state_hash_before": sealed["state_hash_before"], "state_hash_after": sealed["state_hash_after"],
                     "edit_ids": sealed["edit_ids"], "changed_edge_ids": sealed["changed_edge_ids"]}
@@ -631,16 +673,14 @@ class RepairService:
             if replay is not None:
                 return replay
             ev, ids = self._revert_ids(event_id, edit_ids)
-            try:
-                sealed = TX.preview_revert(self.state, self.audit, ids)
-            except StateError as e:
-                raise _map(e)
+            log, sealed = self._seal_revert(ev, ids)
             if self._revert_hash(sealed["preview_hash"], event_id, ids) != preview_hash:
                 raise ServiceError("STALE_PREVIEW", "the state, the event or the chosen edits differ from the preview; request a new preview")
             try:
-                new_state, audit_row = TX.commit_revert(self.state, sealed, self.audit, ids, actor=actor, at=self.clock())
+                new_state, audit_row = TX.commit_revert(self.state, sealed, log, ids, actor=actor, at=self.clock())
             except StateError as e:
                 raise _map(e)
+            audit_row = {**audit_row, "event_id": _event_id(audit_row, "revert", event_id)}
             pid = next((e["proposal_id"] for e in self.events if e["event_id"] == event_id and e["kind"] == "COMMIT"), None)
             if pid is None:
                 raise ServiceError("NOT_FOUND", f"event {event_id}")
@@ -649,7 +689,8 @@ class RepairService:
                      "state_hash_after": audit_row["state_hash_after"], "preview_hash": audit_row["preview_hash"],
                      "actor": actor, "at": audit_row["at"], "kind": "REVERT", "reverts_event_id": event_id,
                      "generator_id": self.props[pid]["generator"]["generator_id"] if pid in self.props else None}
-            resp = {"event_id": audit_row["event_id"], "proposal_id": pid, "state_hash_after": audit_row["state_hash_after"]}
+            resp = {"event_id": audit_row["event_id"], "proposal_id": pid, "state_hash_before": audit_row["state_hash_before"],
+                    "state_hash_after": audit_row["state_hash_after"]}
             idem = {"scope": scope, "key": idempotency_key, "fingerprint": fp, "response": resp}
             self._publish_and_reload(audit_row, entry, self._paths(self.state, qids), self._paths(new_state, qids), new_state, idem)
             return resp

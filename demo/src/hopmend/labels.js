@@ -264,6 +264,10 @@ const lowerFirst = (s) => (s ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 // A cause name as it reads inside a sentence.
 export const causeInSentence = (code) => (CAUSE_TEXT[code] ? lowerFirst(CAUSE_TEXT[code].short) : String(code));
 
+// The words on a broken hop, in the hop row and on the graph line. A hop with an end that only exists inside a longer node name
+// is named by that cause; every other broken hop (a missing relation, or no cause tag) reads "no relation".
+export const brokenHopText = (tags) => ((tags || []).includes("K4") ? causeInSentence("K4") : "no relation");
+
 // Ways of reading that still get through a chain, as one sentence (the fourth line of a chain card).
 export function reachSentence(chain) {
   const on = REACH_MODES.filter((m) => chain.reach && chain.reach[m]);

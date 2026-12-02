@@ -1,5 +1,5 @@
 import React from "react";
-import { BRIDGE_TEXT, CAUSE_TEXT, ENDPOINT_NAME, ENDPOINT_TEXT, REACH_MODES, REACH_PHRASE, REACH_BASIS_TEXT } from "./labels.js";
+import { BRIDGE_TEXT, CAUSE_TEXT, ENDPOINT_NAME, ENDPOINT_TEXT, REACH_MODES, REACH_PHRASE, REACH_BASIS_TEXT, brokenHopText } from "./labels.js";
 import { pathSegments } from "./model.js";
 
 const BRIDGE_WORD = { shared: "one node", K2: "two nodes (split)", undetermined: "not determined" };
@@ -39,7 +39,7 @@ export default function HopPath({ chain, selectedHop, onSelectHop, travelKey, co
             <span className="hm-hop-line" aria-hidden="true">
               <span className="hm-hop-mark">{broken ? "✕" : "→"}</span>
             </span>
-            <span className="hm-hop-note">{broken ? "no relation" : "relation"}</span>
+            <span className="hm-hop-note">{broken ? brokenHopText(hop.tags) : "relation"}</span>
           </>
         );
         return (

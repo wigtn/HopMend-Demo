@@ -7,8 +7,13 @@
 # load_sample). The scan names no new word in it.
 # Re-pinned 2026-12-02: contracts.py gained the generator method value manual (a proposal written by a person, as in the shipped MuSiQue
 # development sample); two enum lines, no new scanned word. Needs the first author's confirmation.
+# Re-pinned 2026-12-02: repair_service.py computes a revert from its own event (and that event's reverts) only, refuses it when a later
+# event still in effect wrote a row it would undo, and returns state_hash_before in the event view and the write responses. The scan names
+# no forbidden word in it, before or after. A stored retry response written before that field existed gets state_hash_before from
+# the event's ledger entry in memory (the stored file is not rewritten). A new event is stored under an id that also binds its proposal
+# (apply) or the event it reverts (revert); ids on disk are read as stored. Needs the first author's confirmation.
 edgeprobation/hopmend/contracts.py f39175037e2849c1a40f55c6dc026506f678d623939f8e47cbdb6936f7c7726d
 edgeprobation/hopmend/contracts_guard.py 2ab95000f001cce3b3e4c9ee31f0cfd0041fcb7c3ea5fd43d89390dbbb0ca873
-edgeprobation/hopmend/repair_service.py b8ab47cceb43f53ef18f340bd36d50d0620eb2f8a839934678031aab329e57eb
+edgeprobation/hopmend/repair_service.py 2eda358226dc71e2236d5745d6c4df95b1d191b3b5adafc4c2fbc71281a515e3
 edgeprobation/hopmend/sample_fixture.py 479df969d35391133dcdcd69e7f4e946d27e381757bc6a84b9d5c63a7225b986
 edgeprobation/hopmend/state_adapter.py 6faa4a7c4041deed41bf736f648a634883ce7e534f86ed726ea058532e06c6e8

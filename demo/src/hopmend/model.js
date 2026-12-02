@@ -1,4 +1,5 @@
 // Pure helpers that turn API rows into what the screens draw. No React, no DOM.
+import { brokenHopText } from "./labels.js";
 
 // Entities along the chain, in reading order. A shared bridge shows one entity; a split bridge shows two with a gap.
 // Returns [{type: "entity", name, status, nodes, hopId, side} | {type: "hop", hop, index} | {type: "bridge", bridge}].
@@ -51,9 +52,21 @@ export function locateSpan(text, evidence) {
 
 const norm = (s) => String(s || "").trim().toLowerCase();
 
+// Column spacing of the chain graph. Nodes are drawn over the lines and a line's text sits at its middle, so the step between two
+// columns leaves room, between the widest node boxes of the two columns, for the longest text written on a line between them and a
+// free stretch of line on each side of it. Widths are estimated from the length of the text (the graph's 12 px type is at most about
+// 7 px a character, bold included; a node adds 2 x 8 px padding and its border), because the layout is made before anything is drawn.
+const CHAR_W = 7;
+const NODE_PAD = 22;
+const LINE_FREE = 16;
+const MIN_STEP = 190;
+const textW = (s) => String(s || "").length * CHAR_W;
+
 // One picture of a chain, taken as-is from the server (GET /chains/{qid}: chain + subgraph of the current State):
 // nodes, stored edges (an edge the operator added carries added: true), and what is missing on the path.
-export function picture(chain, subgraph) {
+// `proposals` (the chain's proposals) only widen the layout: the text a previewed relation addition would draw ("will add:" over
+// the relation) gets room between its two columns, so that opening a preview does not move the nodes.
+export function picture(chain, subgraph, proposals = []) {
   const nodes = (subgraph.nodes || []).map((n) => ({ id: n.node_id, label: n.name, aliases: n.aliases || [] }));
   const ids = new Set(nodes.map((n) => n.id));
   const hops = chain.hops || [];
@@ -69,17 +82,6 @@ export function picture(chain, subgraph) {
     h.b_nodes.forEach((n) => place(n, i + 1));
   });
   nodes.forEach((n) => place(n.id, hops.length + 1));
-  const seen = {};
-  const positions = {};
-  nodes
-    .slice()
-    .sort((x, y) => col[x.id] - col[y.id])
-    .forEach((n) => {
-      const c = col[n.id];
-      const k = seen[c] || 0;
-      seen[c] = k + 1;
-      positions[n.id] = { x: c * 190, y: (k - (rows[c] - 1) / 2) * 96 + (c % 2 ? 14 : -14) };
-    });
   const hopOf = (s, o) =>
     hops.find((h) => (h.a_nodes.includes(s) && h.b_nodes.includes(o)) || (h.a_nodes.includes(o) && h.b_nodes.includes(s)));
   const edges = (subgraph.edges || [])
@@ -90,8 +92,44 @@ export function picture(chain, subgraph) {
     if (h.fact) return;
     const s = h.a_nodes.find((n) => ids.has(n));
     const o = h.b_nodes.find((n) => ids.has(n));
-    if (s && o && s !== o) gaps.push({ id: `gap:${h.hop_id}`, s, o, label: "no fact" });
+    if (s && o && s !== o) gaps.push({ id: `gap:${h.hop_id}`, s, o, label: brokenHopText(h.tags) });
   });
+  // the longest text on a line between column c and column c + 1, and the widest node of each column
+  const room = {};
+  const widest = {};
+  const roomFor = (s, o, width) => {
+    if (col[s] === undefined || col[o] === undefined || Math.abs(col[s] - col[o]) !== 1) return;
+    const c = Math.min(col[s], col[o]);
+    room[c] = Math.max(room[c] || 0, width);
+  };
+  nodes.forEach((n) => {
+    widest[col[n.id]] = Math.max(widest[col[n.id]] || 0, textW(n.label) + NODE_PAD);
+  });
+  edges.forEach((e) => roomFor(e.s, e.o, textW(e.rel)));
+  gaps.forEach((g) => roomFor(g.s, g.o, textW(g.label)));
+  proposals.forEach((p) => {
+    if (p.kind !== "R2_ADD" || !p.fact) return;
+    (p.targets || []).filter((x) => x.qid === chain.qid).forEach((x) => {
+      const h = hops.find((y) => y.hop_id === x.hop_id);
+      if (h && h.a_nodes.length === 1 && h.b_nodes.length === 1) roomFor(h.a_nodes[0], h.b_nodes[0], Math.max(textW("will add:"), textW(p.fact.rel)));
+    });
+  });
+  const xs = [0];
+  for (let c = 1; c <= hops.length + 1; c += 1) {
+    const need = ((widest[c - 1] || 0) + (widest[c] || 0)) / 2 + (room[c - 1] || 0) + 2 * LINE_FREE;
+    xs[c] = xs[c - 1] + Math.max(MIN_STEP, Math.ceil(need));
+  }
+  const seen = {};
+  const positions = {};
+  nodes
+    .slice()
+    .sort((x, y) => col[x.id] - col[y.id])
+    .forEach((n) => {
+      const c = col[n.id];
+      const k = seen[c] || 0;
+      seen[c] = k + 1;
+      positions[n.id] = { x: xs[c], y: (k - (rows[c] - 1) / 2) * 96 + (c % 2 ? 14 : -14) };
+    });
   (chain.bridges || []).forEach((b) => {
     if (b.state === "shared") return;
     const L = hops.find((h) => h.hop_id === b.left);

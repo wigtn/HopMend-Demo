@@ -346,7 +346,7 @@ export default function ChainDetail({ qid, go, appState, onChanged, registerEsc,
   useEffect(() => {
     if (!data) return undefined;
     const statuses = Object.fromEntries(data.proposals.map((p) => [p.proposal_id, p.status]));
-    const cur = { key: `${appState?.run_id}|${stampOf(data)}`, pic: picture(data.chain, data.subgraph), subgraph: data.subgraph, statuses };
+    const cur = { key: `${appState?.run_id}|${stampOf(data)}`, pic: picture(data.chain, data.subgraph, data.proposals), subgraph: data.subgraph, statuses };
     const cached = snapshots.current[qid];
     if (cached && cached.cur.key === cur.key) {
       setPair({ prev: cached.prev, cur: cached.cur });

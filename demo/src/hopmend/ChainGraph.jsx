@@ -6,8 +6,7 @@ import cytoscape from "cytoscape";
 // went away fades, and a node that was merged away docks under the node that now carries its name.
 // `ghost` ({ kind, s, o, text } or null) is one dashed line for what approving the open preview would add. It is not a
 // stored edge: it is drawn on the current picture only and never counted in data-edges, data-added-edges or data-gaps.
-// model.js words a missing hop as "no fact"; the screens call it "no relation".
-const GAP_LABEL = { "no fact": "no relation" };
+// A gap carries its own words from model.js: "no relation", or the cause for a hop broken at a mention boundary (labels.js).
 
 function palette(el) {
   const cs = getComputedStyle(el);
@@ -99,6 +98,7 @@ const BOX_MIN = 150;
 const BOX_MAX = 360;
 const BOX_PAD = 36;
 const ZOOM_CAP = 1.25;
+const ZOOM_MIN = 0.3;
 
 const lerp = (a, b, t) => a + (b - a) * t;
 // Whether a line between two points runs more up-down than sideways, and where its text then goes (left of the line).
@@ -122,7 +122,7 @@ export default function ChainGraph({ morph, t, theme, selectedHop, traceTick, re
         classes: e.added ? "added" : "",
       })),
       ...morph.gaps.map((g) => {
-        const text = GAP_LABEL[g.label] || g.label;
+        const text = g.label;
         const at = (id) => morph.pos(id, g.where === "a" ? 0 : 1);
         return { data: { id: `g:${g.key}`, source: g.s, target: g.o, hopA: "", hopB: "", ...beside(text, -9), label: text }, classes: upright(at(g.s), at(g.o)) ? "gap upright" : "gap" };
       }),
@@ -135,11 +135,19 @@ export default function ChainGraph({ morph, t, theme, selectedHop, traceTick, re
       autoungrabify: true,
       boxSelectionEnabled: false,
       wheelSensitivity: 0.25,
-      minZoom: 0.3,
+      minZoom: ZOOM_MIN,
       maxZoom: 2.5,
     });
-    // Height from the drawn extent. Both ends of the before / after slider count, so moving it does not resize the box.
-    const drawn = cy.elements().boundingBox();
+    // Height, zoom and centre from the drawn extent of both ends of the before / after slider: "Previous" and the slider move the
+    // nodes to their earlier places in this same box (after a merge the earlier picture can be the wider one), and moving the slider
+    // does not resize the box. The elements are measured at the earlier places, then put back at the current ones.
+    const extentAt = (key) => {
+      cy.batch(() => morph.nodes.forEach((n) => cy.getElementById(n.id).position({ ...n[key] })));
+      return cy.elements().boundingBox();
+    };
+    const earlier = extentAt("from");
+    const current = extentAt("to");
+    const drawn = { x1: Math.min(earlier.x1, current.x1), x2: Math.max(earlier.x2, current.x2), y1: Math.min(earlier.y1, current.y1), y2: Math.max(earlier.y2, current.y2) };
     let top = drawn.y1;
     let bottom = drawn.y2;
     morph.nodes.forEach((n) =>
@@ -155,10 +163,14 @@ export default function ChainGraph({ morph, t, theme, selectedHop, traceTick, re
     box.current.style.height = `${tall}px`;
     box.current.dataset.fitHeight = String(tall);
     cy.resize();
-    cy.fit(undefined, BOX_PAD);
-    if (cy.zoom() > ZOOM_CAP) {
-      cy.zoom(ZOOM_CAP);
-      cy.center();
+    // A wide chain in a narrow box needs a smaller zoom than the wheel may reach: the first fit gets the zoom it needs, so that both
+    // ends of the chain are in the box. The fit is made to the extent of both pictures (as cy.fit does for one: padding BOX_PAD, then
+    // at most ZOOM_CAP, centred).
+    if (!cy.elements().empty()) {
+      const fitZoom = Math.min((cy.width() - 2 * BOX_PAD) / wide, (cy.height() - 2 * BOX_PAD) / Math.max(1, drawn.y2 - drawn.y1));
+      if (fitZoom > 0 && fitZoom < ZOOM_MIN) cy.minZoom(fitZoom);
+      const z = Math.max(cy.minZoom(), Math.min(ZOOM_CAP, fitZoom));
+      cy.viewport({ zoom: z, pan: { x: (cy.width() - z * (drawn.x1 + drawn.x2)) / 2, y: (cy.height() - z * (drawn.y1 + drawn.y2)) / 2 } });
     }
     cy.on("tap", "edge", (ev) => {
       const hop = ev.target.data("hopB") || ev.target.data("hopA");
