@@ -1,0 +1,2 @@
+# Files that stay in the repository but are left out of an exported snapshot (git archive, release archives).
+docs/internal/ export-ignore

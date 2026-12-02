@@ -1,0 +1,3073 @@
+{
+ "edges": [
+  {
+   "edge_id": "e0209d34cd2b518",
+   "o": "h:the winner",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "was crowned as",
+   "s": "h:fantasia",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e05c0c81e577845",
+   "o": "h:lord keeper of the great seal",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "holds the title of",
+   "s": "h:sir nicholas bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e092c60a7094d30",
+   "o": "h:amy poehler",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e0a63199210b849",
+   "o": "h:thebes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "body was believed to be conveyed from",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e0d55f82f35f25a",
+   "o": "h:1948",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "was completed in",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e0ef70203f7e726",
+   "o": "h:compilation album",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "is a",
+   "s": "h:great grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e0f3e9600f1d99f",
+   "o": "h:gold background railings",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "has",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e0f6cc8e81dc42c",
+   "o": "h:six heads",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "is the first in a series of",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e121de326cf4575",
+   "o": "h:lake george",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is situated between",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e131d6ba64f6870",
+   "o": "h:moby grape s columbia albums",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "compiles songs from",
+   "s": "h:great grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e13718ef47f213a",
+   "o": "h:interest in moby grape",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "capitalizes on",
+   "s": "h:great grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e167ba3d5ea5ac7",
+   "o": "h:kdkk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "simulcasted on",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e1737ad2e57bcc7",
+   "o": "h:minnesota",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is part of",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e19ddd8bb1be181",
+   "o": "h:aegialeus death",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "died of grief after",
+   "s": "h:adrastus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e221a78cdfb2195",
+   "o": "h:the lego batman toy line",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is based on",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e22f6b3ac976f70",
+   "o": "h:season five finalist",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "is",
+   "s": "h:ace young",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e231a3c16002eb9",
+   "o": "h:jared stern",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "written by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e247dd3e984b19f",
+   "o": "h:20 granite creek",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "influenced by",
+   "s": "h:moby grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e24b6dd6a301acc",
+   "o": "h:anne bacon",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "has mother",
+   "s": "h:francis bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e27fa366c2cda3b",
+   "o": "h:francis bacon s uncle",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is",
+   "s": "h:1st baron burghley",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e2acdd79941c721",
+   "o": "h:death of their fathers",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "wished to avenge",
+   "s": "h:epigoni",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e2becdd10243ecd",
+   "o": "h:kakk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "simulcasted on",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e2c1f574d389c24",
+   "o": "h:zach galifianakis",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "features",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e2c261435cd5cea",
+   "o": "h:moby grape 69",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "has albums including",
+   "s": "h:moby grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e2dc42ded48be53",
+   "o": "h:matthias gr newald",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "detects influence of",
+   "s": "h:denis farr",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e30c18c5a24b34c",
+   "o": "h:1st baron burghley",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "holds the title of",
+   "s": "h:william cecil",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e31e15f7aed66bc",
+   "o": "h:denmark",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is co-production of",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e337019b6442512",
+   "o": "h:erik sommers",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "written by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e34c3477d142f7f",
+   "o": "h:tamyra gray",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "was co-written by",
+   "s": "h:i believe",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e361d7448db8c98",
+   "o": "h:sanchez",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "beat",
+   "s": "h:phillips",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e38dff593a99cb0",
+   "o": "h:1884",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "was born in",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e3bf7bc662ec474",
+   "o": "h:villages",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ],
+   "rel": "includes",
+   "s": "h:malko tarnovo municipality",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e3c55c908e5bf84",
+   "o": "h:sons of argive heroes",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "are",
+   "s": "h:epigoni",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e3fbb2165647300",
+   "o": "h:pagae",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "was buried at",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e4003368e995aaa",
+   "o": "h:sundazed records",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "released by",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e431082a279ce44",
+   "o": "h:adrastus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is the grandson of",
+   "s": "h:diomedes",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e4382559ab8587c",
+   "o": "h:ralph fiennes",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "features",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e44cd15453e1aee",
+   "o": "h:thebes",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "attacked",
+   "s": "h:epigoni",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e4df3968ff475fe",
+   "o": "h:john whittington",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "written by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e4e0e065b5b36fc",
+   "o": "h:seventh",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "placed",
+   "s": "h:hudson",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e500759845f3468",
+   "o": "h:the war of the epigoni",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "occurred before",
+   "s": "h:theban war",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e53b67aa3501239",
+   "o": "h:joker s latest plan",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "overcomes",
+   "s": "h:batman",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e551ac52dc29b33",
+   "o": "h:jill flint",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e5626bcdd9b0b16",
+   "o": "h:chris mckenna",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "written by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e56a8b9b072dfa8",
+   "o": "h:warner animation group",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "produced by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e56f157637b9bbe",
+   "o": "h:burgas province",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ],
+   "rel": "is a municipality in",
+   "s": "h:malko tarnovo municipality",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e58317394bc5505",
+   "o": "h:roy lee",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "produced by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e5fc7dcc5ec1581",
+   "o": "h:the throne",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "refused to give up",
+   "s": "h:eteocles",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e60a7a2389fba10",
+   "o": "h:epigoni",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "was attacked by",
+   "s": "h:thebes",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e64dc01f9b4f284",
+   "o": "h:open mouth",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "features",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e654da70bf04fdb",
+   "o": "h:22 january 1561",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "was born on",
+   "s": "h:francis bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e66cc2f55a57801",
+   "o": "h:independent film",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "is",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e66e0724dbf7849",
+   "o": "h:great grape",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "decided to release",
+   "s": "h:columbia records",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e68d14b729f2f9e",
+   "o": "h:wow",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "has albums including",
+   "s": "h:moby grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e6a156a068a3de9",
+   "o": "h:eteocles",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is the son of",
+   "s": "h:laodamas",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e6a1dc4dceb853a",
+   "o": "h:2009",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "released in",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e6b65d26fd13c4c",
+   "o": "h:diana degarmo",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "proposed marriage to",
+   "s": "h:ace young",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e6c53375424b62f",
+   "o": "h:academy award",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "won",
+   "s": "h:hudson",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e6cf7b12c8a68f9",
+   "o": "h:dan lin",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "produced by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7081929d6525e3",
+   "o": "h:the lego movie",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is spin-off of",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7142e124f9a94a",
+   "o": "h:robert wahlberg",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7412fa9014195a",
+   "o": "h:rosario dawson",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "features",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e741f164d474de7",
+   "o": "h:united states",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is in",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e757c64ab330b3f",
+   "o": "h:summertime",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "performed",
+   "s": "h:fantasia",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e75ebb7a4372dd0",
+   "o": "h:chris mckay",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "directed by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7777535c949b79",
+   "o": "h:laodamas",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "was killed by",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e788c5e2663323c",
+   "o": "h:lake emma township",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is within",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7e139db94f4b89",
+   "o": "h:aegialeus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is the son of",
+   "s": "h:cyanippus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7e54c96e7eae4a",
+   "o": "h:australia",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is co-production of",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7ea036280a54e8",
+   "o": "h:the place and the time",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "performed songs in",
+   "s": "h:moby grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e7f276ea7c2174b",
+   "o": "h:francis bacon",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "is a painting by",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e802a68b476b9d0",
+   "o": "h:formless blob of flesh",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "is largely",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e8420b81642841c",
+   "o": "h:870 am",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "operates on",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e85bdcd712c65da",
+   "o": "h:ottoman army",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "served in",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e861fee3de5e651",
+   "o": "h:reprise records",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "released by",
+   "s": "h:20 granite creek",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e86347510083ab5",
+   "o": "h:london",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is located in",
+   "s": "h:york house",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e86f4d8b6a6ae28",
+   "o": "h:park rapids",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "located in",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e8855f09fa58f0f",
+   "o": "h:dc comics character batman",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "focuses on",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e8a01b6df76e8be",
+   "o": "h:malko tarnovo",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ],
+   "rel": "includes",
+   "s": "h:malko tarnovo municipality",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e8a81e50bc170ea",
+   "o": "h:strand",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is located near",
+   "s": "h:york house",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e8e1effcf9a3d61",
+   "o": "h:boston",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "shot in",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e91b430fbe094bd",
+   "o": "h:radio station",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "is a",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e93e79df627f064",
+   "o": "h:malko tarnovo",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "was born in",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e94206c8c7ad139",
+   "o": "h:joey mcintyre",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e9a17891e30506a",
+   "o": "h:military officer",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "was",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e9dffaca32993c4",
+   "o": "h:minnesota",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is in",
+   "s": "h:hubbard county",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "e9e4d7e7520c3d9",
+   "o": "h:batman",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "reprises role as",
+   "s": "h:will arnett",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ea02a7f3edc0fe3",
+   "o": "h:3d computer animated superhero comedy film",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ea02b21b46edf99",
+   "o": "h:london",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "is located in",
+   "s": "h:hanover gallery",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ea22c21524ad7d1",
+   "o": "h:michael cera",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "features",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ea894a87457b74d",
+   "o": "h:theban war",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "fought in",
+   "s": "h:polynices",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ea8c127e2da1c1e",
+   "o": "h:recording artist",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "gained success as",
+   "s": "h:fantasia",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eacdafd92288702",
+   "o": "h:francis bacon s mother s sister",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is married to",
+   "s": "h:william cecil",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eacee9fd743eb99",
+   "o": "h:great grape",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "released",
+   "s": "h:columbia records",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eae746f64a2a3c7",
+   "o": "h:american idol",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "became the winner of",
+   "s": "h:phillips",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eaf15bb38c5ad21",
+   "o": "h:one of the epigoni",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is identified as",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eaf9c845733111b",
+   "o": "h:compilation album",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "is",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eb21ea0ba4c6894",
+   "o": "h:exile of diomedes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "took the throne after",
+   "s": "h:cyanippus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eb656037750e889",
+   "o": "h:eliza dushku",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eb7b51e5af93df7",
+   "o": "h:greek mythology",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "are featured in",
+   "s": "h:epigoni",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eba341115c04d08",
+   "o": "h:double lp format",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "released in",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ebbf4b32326b8b1",
+   "o": "h:hanover gallery",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "was held at",
+   "s": "h:november 1949 exhibition",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ebe8c62287c579c",
+   "o": "h:alternative versions",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "contains",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec00757b498630e",
+   "o": "h:december 11 1934",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "died on",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec225a63de108f1",
+   "o": "h:clay township",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is within",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec47801a3e9bb6c",
+   "o": "h:hubbard county roads 24",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is located at the junction of",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec6328ec9611f43",
+   "o": "h:screaming figure",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "shows",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec634b22104288c",
+   "o": "h:grammy",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "won",
+   "s": "h:hudson",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ec9f68870fe97be",
+   "o": "h:adrastus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is the daughter of",
+   "s": "h:deipyle",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eca14c1adac25da",
+   "o": "h:1972",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "released in",
+   "s": "h:great grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eca44ea6e2e5db9",
+   "o": "h:megaris",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "is located in",
+   "s": "h:pagae",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eca6551cc28eeae",
+   "o": "h:turkish army",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "was a general of",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ecbb327e01484fc",
+   "o": "h:hubbard county roads 4",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is located at the junction of",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ecc924907c3792e",
+   "o": "h:dreams",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "released",
+   "s": "h:diana degarmo",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ece1ac1d6317d28",
+   "o": "h:united states",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "is co-production of",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ece3d2fb8ce57ed",
+   "o": "h:christopher miller",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "produced by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ecf8dae118c9d4d",
+   "o": "h:york house",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "was born at",
+   "s": "h:francis bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed1937fe006ebd6",
+   "o": "h:eteocles",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "is brother of",
+   "s": "h:polynices",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed21fdfdb9e7dc7",
+   "o": "h:mike o malley",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed2c5662c230ba8",
+   "o": "h:coffee talk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "broadcasts",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed2d46bbf3668ef",
+   "o": "h:american idol",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "proposed on stage during",
+   "s": "h:ace young",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed372d40369fc9c",
+   "o": "h:may 2006",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "was shot in",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed634a7b93a34cb",
+   "o": "h:cd format",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "released in",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ed8d44ea3dabdd8",
+   "o": "h:i believe",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "released",
+   "s": "h:fantasia",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eda53925baef472",
+   "o": "h:park rapids",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is situated between",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ede47245be950bf",
+   "o": "h:outtakes",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "contains",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee02021c5d2cb09",
+   "o": "h:november 1949 exhibition",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ],
+   "rel": "was painted in preparation for",
+   "s": "h:head i",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee0fac54663c323",
+   "o": "h:pegae",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "was worshipped as a hero at",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee2129ef5e4f284",
+   "o": "h:bulgaria",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ],
+   "rel": "is located in",
+   "s": "h:malko tarnovo municipality",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee526d210b1e193",
+   "o": "h:hubbard county",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is located in",
+   "s": "h:emmaville",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee57704cc33245a",
+   "o": "h:fathers attack on thebes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ],
+   "rel": "avenged",
+   "s": "h:aegialeus",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee5dcb1d01a2288",
+   "o": "h:sir nicholas bacon",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is the son of",
+   "s": "h:francis bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee7bc336527a152",
+   "o": "h:emmaville",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "contains",
+   "s": "h:hubbard county",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee8a371015d64c0",
+   "o": "h:seth grahame smith",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "written by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ee9a65f83ef6e68",
+   "o": "h:fantasia s performance as his favorite idol moment",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "considered",
+   "s": "h:simon cowell",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "eeedc292d3f2a7f",
+   "o": "h:columbia records",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ],
+   "rel": "released by",
+   "s": "h:great grape",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef01b13db2a6658",
+   "o": "h:anthony cooke",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ],
+   "rel": "is the daughter of",
+   "s": "h:anne bacon",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef09ba9e6a74fa2",
+   "o": "h:united states",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ],
+   "rel": "is part of",
+   "s": "h:hubbard county",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef1ab3ff73ae009",
+   "o": "h:demos",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "contains",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef2cf0e92a89833",
+   "o": "h:ankara",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "died in",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef37bdda45fdcd7",
+   "o": "h:hybrid classic country conservative talk radio",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "has format",
+   "s": "h:kprm",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef5676ba40e0329",
+   "o": "h:phil lord",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ],
+   "rel": "produced by",
+   "s": "h:the lego batman movie",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "ef97ce4bcddd66d",
+   "o": "h:thebaid",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ],
+   "rel": "is subject of",
+   "s": "h:theban war",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efaff9bbafd64c2",
+   "o": "h:will arnett",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ],
+   "rel": "stars",
+   "s": "h:on broadway",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efbc50005e848f1",
+   "o": "h:minnesota",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ],
+   "rel": "is in",
+   "s": "h:park rapids",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efc89538e3c509f",
+   "o": "h:tirnovadjik",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ],
+   "rel": "was born in",
+   "s": "h:mehmet hayri tarhan",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efd5770136cce98",
+   "o": "h:nine seasons",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ],
+   "rel": "had",
+   "s": "h:american idol",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efe7f8dad86d806",
+   "o": "h:live versions",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ],
+   "rel": "contains",
+   "s": "h:the place and the time",
+   "status": "MAIN"
+  },
+  {
+   "edge_id": "efef79386b4c88c",
+   "o": "h:season three runner up",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ],
+   "rel": "is",
+   "s": "h:diana degarmo",
+   "status": "MAIN"
+  }
+ ],
+ "nodes": [
+  {
+   "aliases": [],
+   "name": "1884",
+   "node_id": "h:1884",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "1948",
+   "node_id": "h:1948",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "1972",
+   "node_id": "h:1972",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "1st Baron Burghley"
+   ],
+   "name": "1st baron burghley",
+   "node_id": "h:1st baron burghley",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "20 Granite Creek"
+   ],
+   "name": "20 granite creek",
+   "node_id": "h:20 granite creek",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "2009",
+   "node_id": "h:2009",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "22 January 1561"
+   ],
+   "name": "22 january 1561",
+   "node_id": "h:22 january 1561",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "3D computer-animated superhero comedy film"
+   ],
+   "name": "3d computer animated superhero comedy film",
+   "node_id": "h:3d computer animated superhero comedy film",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "870 AM"
+   ],
+   "name": "870 am",
+   "node_id": "h:870 am",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Academy Award"
+   ],
+   "name": "academy award",
+   "node_id": "h:academy award",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Ace Young"
+   ],
+   "name": "ace young",
+   "node_id": "h:ace young",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "Adrastus"
+   ],
+   "name": "adrastus",
+   "node_id": "h:adrastus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Aegialeus"
+   ],
+   "name": "aegialeus",
+   "node_id": "h:aegialeus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Aegialeus' death"
+   ],
+   "name": "aegialeus death",
+   "node_id": "h:aegialeus death",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "alternative versions",
+   "node_id": "h:alternative versions",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "American Idol"
+   ],
+   "name": "american idol",
+   "node_id": "h:american idol",
+   "passage_ids": [
+    "pcab6da8715497095",
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "Amy Poehler"
+   ],
+   "name": "amy poehler",
+   "node_id": "h:amy poehler",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Ankara"
+   ],
+   "name": "ankara",
+   "node_id": "h:ankara",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "Anne Bacon"
+   ],
+   "name": "anne bacon",
+   "node_id": "h:anne bacon",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Anthony Cooke"
+   ],
+   "name": "anthony cooke",
+   "node_id": "h:anthony cooke",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Australia"
+   ],
+   "name": "australia",
+   "node_id": "h:australia",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Batman"
+   ],
+   "name": "batman",
+   "node_id": "h:batman",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Boston"
+   ],
+   "name": "boston",
+   "node_id": "h:boston",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Bulgaria"
+   ],
+   "name": "bulgaria",
+   "node_id": "h:bulgaria",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ]
+  },
+  {
+   "aliases": [
+    "Burgas Province"
+   ],
+   "name": "burgas province",
+   "node_id": "h:burgas province",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ]
+  },
+  {
+   "aliases": [
+    "CD format"
+   ],
+   "name": "cd format",
+   "node_id": "h:cd format",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "Chris McKay"
+   ],
+   "name": "chris mckay",
+   "node_id": "h:chris mckay",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Chris McKenna"
+   ],
+   "name": "chris mckenna",
+   "node_id": "h:chris mckenna",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Christopher Miller"
+   ],
+   "name": "christopher miller",
+   "node_id": "h:christopher miller",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Clay Township"
+   ],
+   "name": "clay township",
+   "node_id": "h:clay township",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Coffee Talk"
+   ],
+   "name": "coffee talk",
+   "node_id": "h:coffee talk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Columbia Records"
+   ],
+   "name": "columbia records",
+   "node_id": "h:columbia records",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "compilation album",
+   "node_id": "h:compilation album",
+   "passage_ids": [
+    "p45d570e932ed1a17",
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Cyanippus"
+   ],
+   "name": "cyanippus",
+   "node_id": "h:cyanippus",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Dan Lin"
+   ],
+   "name": "dan lin",
+   "node_id": "h:dan lin",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "DC Comics character Batman"
+   ],
+   "name": "dc comics character batman",
+   "node_id": "h:dc comics character batman",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "death of their fathers",
+   "node_id": "h:death of their fathers",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "December 11, 1934"
+   ],
+   "name": "december 11 1934",
+   "node_id": "h:december 11 1934",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "Deipyle"
+   ],
+   "name": "deipyle",
+   "node_id": "h:deipyle",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "demos",
+   "node_id": "h:demos",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "Denis Farr"
+   ],
+   "name": "denis farr",
+   "node_id": "h:denis farr",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Denmark"
+   ],
+   "name": "denmark",
+   "node_id": "h:denmark",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Diana DeGarmo"
+   ],
+   "name": "diana degarmo",
+   "node_id": "h:diana degarmo",
+   "passage_ids": [
+    "pcab6da8715497095",
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "Diomedes"
+   ],
+   "name": "diomedes",
+   "node_id": "h:diomedes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "double LP format"
+   ],
+   "name": "double lp format",
+   "node_id": "h:double lp format",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "Dreams"
+   ],
+   "name": "dreams",
+   "node_id": "h:dreams",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Eliza Dushku"
+   ],
+   "name": "eliza dushku",
+   "node_id": "h:eliza dushku",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Emmaville"
+   ],
+   "name": "emmaville",
+   "node_id": "h:emmaville",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Epigoni"
+   ],
+   "name": "epigoni",
+   "node_id": "h:epigoni",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Erik Sommers"
+   ],
+   "name": "erik sommers",
+   "node_id": "h:erik sommers",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Eteocles"
+   ],
+   "name": "eteocles",
+   "node_id": "h:eteocles",
+   "passage_ids": [
+    "p79da14abfd5f3919",
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "exile of Diomedes"
+   ],
+   "name": "exile of diomedes",
+   "node_id": "h:exile of diomedes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Fantasia"
+   ],
+   "name": "fantasia",
+   "node_id": "h:fantasia",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Fantasia's performance as his favorite Idol moment"
+   ],
+   "name": "fantasia s performance as his favorite idol moment",
+   "node_id": "h:fantasia s performance as his favorite idol moment",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "fathers' attack on Thebes"
+   ],
+   "name": "fathers attack on thebes",
+   "node_id": "h:fathers attack on thebes",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "formless blob of flesh",
+   "node_id": "h:formless blob of flesh",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Francis Bacon"
+   ],
+   "name": "francis bacon",
+   "node_id": "h:francis bacon",
+   "passage_ids": [
+    "p1cb577bf98523ec6",
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Francis Bacon's mother's sister"
+   ],
+   "name": "francis bacon s mother s sister",
+   "node_id": "h:francis bacon s mother s sister",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Francis Bacon's uncle"
+   ],
+   "name": "francis bacon s uncle",
+   "node_id": "h:francis bacon s uncle",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "gold background railings",
+   "node_id": "h:gold background railings",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Grammy"
+   ],
+   "name": "grammy",
+   "node_id": "h:grammy",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Great Grape"
+   ],
+   "name": "great grape",
+   "node_id": "h:great grape",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Greek mythology"
+   ],
+   "name": "greek mythology",
+   "node_id": "h:greek mythology",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Hanover Gallery"
+   ],
+   "name": "hanover gallery",
+   "node_id": "h:hanover gallery",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Head I"
+   ],
+   "name": "head i",
+   "node_id": "h:head i",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Hubbard County"
+   ],
+   "name": "hubbard county",
+   "node_id": "h:hubbard county",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Hubbard County Roads 24"
+   ],
+   "name": "hubbard county roads 24",
+   "node_id": "h:hubbard county roads 24",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Hubbard County Roads 4"
+   ],
+   "name": "hubbard county roads 4",
+   "node_id": "h:hubbard county roads 4",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Hudson"
+   ],
+   "name": "hudson",
+   "node_id": "h:hudson",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "hybrid classic country/conservative talk radio"
+   ],
+   "name": "hybrid classic country conservative talk radio",
+   "node_id": "h:hybrid classic country conservative talk radio",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "I Believe"
+   ],
+   "name": "i believe",
+   "node_id": "h:i believe",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "independent film",
+   "node_id": "h:independent film",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "interest in Moby Grape"
+   ],
+   "name": "interest in moby grape",
+   "node_id": "h:interest in moby grape",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Jared Stern"
+   ],
+   "name": "jared stern",
+   "node_id": "h:jared stern",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Jill Flint"
+   ],
+   "name": "jill flint",
+   "node_id": "h:jill flint",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Joey McIntyre"
+   ],
+   "name": "joey mcintyre",
+   "node_id": "h:joey mcintyre",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "John Whittington"
+   ],
+   "name": "john whittington",
+   "node_id": "h:john whittington",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Joker's latest plan"
+   ],
+   "name": "joker s latest plan",
+   "node_id": "h:joker s latest plan",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "KAKK"
+   ],
+   "name": "kakk",
+   "node_id": "h:kakk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "KDKK"
+   ],
+   "name": "kdkk",
+   "node_id": "h:kdkk",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "KPRM"
+   ],
+   "name": "kprm",
+   "node_id": "h:kprm",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Lake Emma Township"
+   ],
+   "name": "lake emma township",
+   "node_id": "h:lake emma township",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Lake George"
+   ],
+   "name": "lake george",
+   "node_id": "h:lake george",
+   "passage_ids": [
+    "p1647f72d910bd8e9"
+   ]
+  },
+  {
+   "aliases": [
+    "Laodamas"
+   ],
+   "name": "laodamas",
+   "node_id": "h:laodamas",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "live versions",
+   "node_id": "h:live versions",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "London"
+   ],
+   "name": "london",
+   "node_id": "h:london",
+   "passage_ids": [
+    "p1cb577bf98523ec6",
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Lord Keeper of the Great Seal"
+   ],
+   "name": "lord keeper of the great seal",
+   "node_id": "h:lord keeper of the great seal",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Malko Tarnovo"
+   ],
+   "name": "malko tarnovo",
+   "node_id": "h:malko tarnovo",
+   "passage_ids": [
+    "p5c03a99c875330a4",
+    "pe04ec9d7ed085784"
+   ]
+  },
+  {
+   "aliases": [
+    "Malko Tarnovo Municipality"
+   ],
+   "name": "malko tarnovo municipality",
+   "node_id": "h:malko tarnovo municipality",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ]
+  },
+  {
+   "aliases": [
+    "Matthias Grünewald"
+   ],
+   "name": "matthias gr newald",
+   "node_id": "h:matthias gr newald",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "May 2006"
+   ],
+   "name": "may 2006",
+   "node_id": "h:may 2006",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Megaris"
+   ],
+   "name": "megaris",
+   "node_id": "h:megaris",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Mehmet Hayri Tarhan"
+   ],
+   "name": "mehmet hayri tarhan",
+   "node_id": "h:mehmet hayri tarhan",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "Michael Cera"
+   ],
+   "name": "michael cera",
+   "node_id": "h:michael cera",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Mike O'Malley"
+   ],
+   "name": "mike o malley",
+   "node_id": "h:mike o malley",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "military officer",
+   "node_id": "h:military officer",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "Minnesota"
+   ],
+   "name": "minnesota",
+   "node_id": "h:minnesota",
+   "passage_ids": [
+    "p1647f72d910bd8e9",
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Moby Grape"
+   ],
+   "name": "moby grape",
+   "node_id": "h:moby grape",
+   "passage_ids": [
+    "p45d570e932ed1a17",
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Moby Grape '69"
+   ],
+   "name": "moby grape 69",
+   "node_id": "h:moby grape 69",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Moby Grape's Columbia albums"
+   ],
+   "name": "moby grape s columbia albums",
+   "node_id": "h:moby grape s columbia albums",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "nine seasons",
+   "node_id": "h:nine seasons",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "November 1949 exhibition"
+   ],
+   "name": "november 1949 exhibition",
+   "node_id": "h:november 1949 exhibition",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "On Broadway"
+   ],
+   "name": "on broadway",
+   "node_id": "h:on broadway",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "one of the Epigoni"
+   ],
+   "name": "one of the epigoni",
+   "node_id": "h:one of the epigoni",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "open mouth",
+   "node_id": "h:open mouth",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "Ottoman Army"
+   ],
+   "name": "ottoman army",
+   "node_id": "h:ottoman army",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "outtakes",
+   "node_id": "h:outtakes",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "Pagae"
+   ],
+   "name": "pagae",
+   "node_id": "h:pagae",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Park Rapids"
+   ],
+   "name": "park rapids",
+   "node_id": "h:park rapids",
+   "passage_ids": [
+    "p1647f72d910bd8e9",
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Pegae"
+   ],
+   "name": "pegae",
+   "node_id": "h:pegae",
+   "passage_ids": [
+    "p79da14abfd5f3919"
+   ]
+  },
+  {
+   "aliases": [
+    "Phil Lord"
+   ],
+   "name": "phil lord",
+   "node_id": "h:phil lord",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Phillips"
+   ],
+   "name": "phillips",
+   "node_id": "h:phillips",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "Polynices"
+   ],
+   "name": "polynices",
+   "node_id": "h:polynices",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "radio station",
+   "node_id": "h:radio station",
+   "passage_ids": [
+    "p58743956a5008e68"
+   ]
+  },
+  {
+   "aliases": [
+    "Ralph Fiennes"
+   ],
+   "name": "ralph fiennes",
+   "node_id": "h:ralph fiennes",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "recording artist",
+   "node_id": "h:recording artist",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Reprise Records"
+   ],
+   "name": "reprise records",
+   "node_id": "h:reprise records",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "Robert Wahlberg"
+   ],
+   "name": "robert wahlberg",
+   "node_id": "h:robert wahlberg",
+   "passage_ids": [
+    "p644d048b62a9b502"
+   ]
+  },
+  {
+   "aliases": [
+    "Rosario Dawson"
+   ],
+   "name": "rosario dawson",
+   "node_id": "h:rosario dawson",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Roy Lee"
+   ],
+   "name": "roy lee",
+   "node_id": "h:roy lee",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Sanchez"
+   ],
+   "name": "sanchez",
+   "node_id": "h:sanchez",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "screaming figure",
+   "node_id": "h:screaming figure",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "season five finalist",
+   "node_id": "h:season five finalist",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "season three runner-up"
+   ],
+   "name": "season three runner up",
+   "node_id": "h:season three runner up",
+   "passage_ids": [
+    "pd0d40a9bf34934ed"
+   ]
+  },
+  {
+   "aliases": [
+    "Seth Grahame-Smith"
+   ],
+   "name": "seth grahame smith",
+   "node_id": "h:seth grahame smith",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "seventh",
+   "node_id": "h:seventh",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Simon Cowell"
+   ],
+   "name": "simon cowell",
+   "node_id": "h:simon cowell",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Sir Nicholas Bacon"
+   ],
+   "name": "sir nicholas bacon",
+   "node_id": "h:sir nicholas bacon",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "six heads",
+   "node_id": "h:six heads",
+   "passage_ids": [
+    "p2fd1f77fd491d17e"
+   ]
+  },
+  {
+   "aliases": [
+    "sons of Argive heroes"
+   ],
+   "name": "sons of argive heroes",
+   "node_id": "h:sons of argive heroes",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Strand"
+   ],
+   "name": "strand",
+   "node_id": "h:strand",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Summertime"
+   ],
+   "name": "summertime",
+   "node_id": "h:summertime",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Sundazed Records"
+   ],
+   "name": "sundazed records",
+   "node_id": "h:sundazed records",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [
+    "Tamyra Gray"
+   ],
+   "name": "tamyra gray",
+   "node_id": "h:tamyra gray",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "The Lego Batman Movie"
+   ],
+   "name": "the lego batman movie",
+   "node_id": "h:the lego batman movie",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "The Lego Batman toy line"
+   ],
+   "name": "the lego batman toy line",
+   "node_id": "h:the lego batman toy line",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "The Lego Movie"
+   ],
+   "name": "the lego movie",
+   "node_id": "h:the lego movie",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "The Place and the Time"
+   ],
+   "name": "the place and the time",
+   "node_id": "h:the place and the time",
+   "passage_ids": [
+    "p45d570e932ed1a17"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "the throne",
+   "node_id": "h:the throne",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "the war of the Epigoni"
+   ],
+   "name": "the war of the epigoni",
+   "node_id": "h:the war of the epigoni",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "the winner",
+   "node_id": "h:the winner",
+   "passage_ids": [
+    "pcab6da8715497095"
+   ]
+  },
+  {
+   "aliases": [
+    "Thebaid"
+   ],
+   "name": "thebaid",
+   "node_id": "h:thebaid",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Theban war"
+   ],
+   "name": "theban war",
+   "node_id": "h:theban war",
+   "passage_ids": [
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Thebes"
+   ],
+   "name": "thebes",
+   "node_id": "h:thebes",
+   "passage_ids": [
+    "p79da14abfd5f3919",
+    "p99665fd7bbdf3a66"
+   ]
+  },
+  {
+   "aliases": [
+    "Tirnovadjik"
+   ],
+   "name": "tirnovadjik",
+   "node_id": "h:tirnovadjik",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "Turkish Army"
+   ],
+   "name": "turkish army",
+   "node_id": "h:turkish army",
+   "passage_ids": [
+    "p5c03a99c875330a4"
+   ]
+  },
+  {
+   "aliases": [
+    "United States"
+   ],
+   "name": "united states",
+   "node_id": "h:united states",
+   "passage_ids": [
+    "p1647f72d910bd8e9",
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [],
+   "name": "villages",
+   "node_id": "h:villages",
+   "passage_ids": [
+    "pe04ec9d7ed085784"
+   ]
+  },
+  {
+   "aliases": [
+    "Warner Animation Group"
+   ],
+   "name": "warner animation group",
+   "node_id": "h:warner animation group",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "Will Arnett"
+   ],
+   "name": "will arnett",
+   "node_id": "h:will arnett",
+   "passage_ids": [
+    "p644d048b62a9b502",
+    "pcc14e2492bb9ab3e"
+   ]
+  },
+  {
+   "aliases": [
+    "William Cecil"
+   ],
+   "name": "william cecil",
+   "node_id": "h:william cecil",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Wow"
+   ],
+   "name": "wow",
+   "node_id": "h:wow",
+   "passage_ids": [
+    "pffc0c789f4909115"
+   ]
+  },
+  {
+   "aliases": [
+    "York House"
+   ],
+   "name": "york house",
+   "node_id": "h:york house",
+   "passage_ids": [
+    "p1cb577bf98523ec6"
+   ]
+  },
+  {
+   "aliases": [
+    "Zach Galifianakis"
+   ],
+   "name": "zach galifianakis",
+   "node_id": "h:zach galifianakis",
+   "passage_ids": [
+    "pcc14e2492bb9ab3e"
+   ]
+  }
+ ],
+ "passages": [
+  {
+   "passage_id": "p1647f72d910bd8e9",
+   "text": "Emmaville is an unincorporated community in Hubbard County, Minnesota, United States, half way between Park Rapids and Lake George. The small community is located at the junction of Hubbard County Roads 4 and 24, within Clay Township and Lake Emma Township. Through the years, population estimates have been listed between 4 and 29.",
+   "title": "Emmaville, Minnesota"
+  },
+  {
+   "passage_id": "p1cb577bf98523ec6",
+   "text": "Francis Bacon was born on 22 January 1561 at York House near the Strand in London, the son of Sir Nicholas Bacon (Lord Keeper of the Great Seal) by his second wife, Anne (Cooke) Bacon, the daughter of the noted humanist Anthony Cooke. His mother's sister was married to William Cecil, 1st Baron Burghley, making Burghley Bacon's uncle.",
+   "title": "Francis Bacon"
+  },
+  {
+   "passage_id": "p2fd1f77fd491d17e",
+   "text": "Head I is a relatively small oil and tempera on hardboard painting by the Irish-born British figurative artist Francis Bacon. Completed in 1948, it is the first in a series of six heads, the remainder of which were painted the following year in preparation for a November 1949 exhibition at the Hanover Gallery in London. Like the others in the series, it shows a screaming figure alone in a room, and focuses on the open mouth. The work shows a skull which has disintegrated on itself and is largely a formless blob of flesh. The entire upper half has disappeared, leaving only the jaw, mouth and teeth and one ear still intact. It is the first of Bacon's paintings to feature gold background railings or bars; later to become a prominent feature of his 1950s work, especially in the papal portraits where they would often appear as enclosing or cages around the figures. It is not known what influences were behind the image; most likely they were multiple – press or war photography, and critic Denis Farr detects the influence of Matthias Grünewald.",
+   "title": "Head I"
+  },
+  {
+   "passage_id": "p45d570e932ed1a17",
+   "text": "The Place and the Time is a compilation album of demos, outtakes, alternative versions and live versions of songs by Moby Grape, released by Sundazed Records in 2009 in CD and double LP format.",
+   "title": "The Place and the Time"
+  },
+  {
+   "passage_id": "p58743956a5008e68",
+   "text": "KPRM (870 AM) is a radio station in Park Rapids, Minnesota. It has a hybrid classic country/conservative talk radio format. Locally, it broadcasts the popular \"Coffee Talk\" morning show, and is currently simulcasted on KDKK and KAKK.",
+   "title": "KPRM"
+  },
+  {
+   "passage_id": "p5c03a99c875330a4",
+   "text": "Mehmet Hayri Tarhan (1884; Tirnovadjik (Malko Tarnovo) – December 11, 1934; Ankara) was a military officer of the Ottoman Army and a general of the Turkish Army.",
+   "title": "Mehmet Hayri Tarhan"
+  },
+  {
+   "passage_id": "p644d048b62a9b502",
+   "text": "On Broadway is an independent film, shot in Boston in May 2006, starring Joey McIntyre, Jill Flint, Eliza Dushku, Mike O'Malley, Robert Wahlberg, Amy Poehler and Will Arnett.",
+   "title": "On Broadway (film)"
+  },
+  {
+   "passage_id": "p79da14abfd5f3919",
+   "text": "Aegialeus was identified as one of the Epigoni, who avenged their fathers' disastrous attack on the city of Thebes by retaking the city, by both Pausanias and Hellanikos. While his father was the only one of the Seven Against Thebes who did not die in the battle, Aegialeus was the only one of the leaders of the Epigoni who was killed when they retook the city. Laodamas, the son of Eteocles, killed him at Glisas, and he was buried at Pagae in Megaris. Adrastus died of grief after his son's death, and Diomedes, Adrastus' grandson by his daughter Deipyle, succeeded him. Aegialeus' son was Cyanippus, who took the throne following the exile of Diomedes. He was worshipped as a hero at Pegae in Megaris, and it was believed that his body had been conveyed thither from Thebes and been buried there",
+   "title": "Aegialeus (King of Argos)"
+  },
+  {
+   "passage_id": "p99665fd7bbdf3a66",
+   "text": "In Greek mythology, Epigoni (; from , meaning \"offspring\") are the sons of the Argive heroes who had fought and been killed in the first Theban war, the subject of the \"Thebaid\", in which Polynices and six allies (the Seven Against Thebes) attacked Thebes because Polynices' brother, Eteocles, refused to give up the throne as promised. The second Theban war, also called the war of the Epigoni, occurred ten years later, when the Epigoni, wishing to avenge the death of their fathers, attacked Thebes.",
+   "title": "Epigoni"
+  },
+  {
+   "passage_id": "pcab6da8715497095",
+   "text": "The performance of \"Summertime\" by Barrino, later known simply as \"Fantasia\", at Top 8 was widely praised, and Simon Cowell considered it as his favorite Idol moment in the nine seasons he was on the show. Fantasia and Diana DeGarmo were the last two finalists, and Fantasia was crowned as the winner. Fantasia released as her coronation single \"I Believe\", a song co-written by season one finalist Tamyra Gray, and DeGarmo released \"Dreams\". Fantasia went on to gain some successes as a recording artist, while Hudson, who placed seventh, became the only Idol contestant so far to win both an Academy Award and a Grammy.",
+   "title": "American Idol"
+  },
+  {
+   "passage_id": "pcc14e2492bb9ab3e",
+   "text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes.",
+   "title": "The Lego Batman Movie"
+  },
+  {
+   "passage_id": "pd0d40a9bf34934ed",
+   "text": "Phillips became the winner, beating Sanchez. Prior to the announcement of the winner, season five finalist Ace Young proposed marriage to season three runner-up Diana DeGarmo on stage – which she accepted.",
+   "title": "American Idol"
+  },
+  {
+   "passage_id": "pe04ec9d7ed085784",
+   "text": "Malko Tarnovo Municipality (Bulgarian: Община Малко Търново, \"Obshtina Malko Tarnovo\") is a municipality in Burgas Province, Bulgaria. It includes the town of Malko Tarnovo and a number of villages.",
+   "title": "Malko Tarnovo Municipality"
+  },
+  {
+   "passage_id": "pffc0c789f4909115",
+   "text": "Great Grape is a compilation album released by Columbia Records in 1972 that compiles songs from three of Moby Grape's Columbia albums - \"Moby Grape\", \"Wow\", and \"Moby Grape '69\". It has been speculated that Columbia's decision to release this album was based solely on trying to capitalize on any interest generated in Moby Grape by the then-recent release of a new studio album, \"20 Granite Creek\", on Reprise Records.",
+   "title": "Great Grape"
+  }
+ ],
+ "run_id": "hm-3c80baad7c31994b",
+ "schema": "hopmend-graph-view/1"
+}

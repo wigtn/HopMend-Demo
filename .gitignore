@@ -1,0 +1,31 @@
+.DS_Store
+*.swp
+.env
+.venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+demo/node_modules/
+demo/dist/
+
+# SHACL pilot: local corpora and generated run artifacts (not publication assets)
+data/
+/data
+pilot/runs/
+pilot/runs_scale80/
+pilot/scale/
+pilot/*.assertions.jsonl
+pilot/compare.json
+pilot/manifest.json
+pilot/p1.json
+pilot/report.*.json
+.venv-checkers/
+
+# demo walkthrough outputs (README "Demo quickstart", examples/portable-*)
+/output/
+
+# llm_wiki app project (experiment output, not tracked)
+NAACL-27-Demo/
+
+# figure previews written next to the paper figures (the PDFs are the figures)
+paper/figures/*.png

@@ -1,0 +1,738 @@
+{
+  "builder": "hippo",
+  "causes": [
+    {
+      "candidates": [
+        {
+          "a_id": "h:diomedes",
+          "a_name": "diomedes",
+          "b_id": "h:exile of diomedes",
+          "b_name": "exile of diomedes",
+          "passage": "p79da14abfd5f3919",
+          "rule": "SENTENCE",
+          "score": 3.0,
+          "sentence": 4
+        },
+        {
+          "a_id": "h:alternative versions",
+          "a_name": "alternative versions",
+          "b_id": "h:outtakes",
+          "b_name": "outtakes",
+          "passage": "p45d570e932ed1a17",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:demos",
+          "a_name": "demos",
+          "b_id": "h:outtakes",
+          "b_name": "outtakes",
+          "passage": "p45d570e932ed1a17",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:1884",
+          "a_name": "1884",
+          "b_id": "h:tirnovadjik",
+          "b_name": "tirnovadjik",
+          "passage": "p5c03a99c875330a4",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:ankara",
+          "a_name": "ankara",
+          "b_id": "h:december 11 1934",
+          "b_name": "december 11 1934",
+          "passage": "p5c03a99c875330a4",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:amy poehler",
+          "a_name": "amy poehler",
+          "b_id": "h:robert wahlberg",
+          "b_name": "robert wahlberg",
+          "passage": "p644d048b62a9b502",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:eliza dushku",
+          "a_name": "eliza dushku",
+          "b_id": "h:jill flint",
+          "b_name": "jill flint",
+          "passage": "p644d048b62a9b502",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:eliza dushku",
+          "a_name": "eliza dushku",
+          "b_id": "h:mike o malley",
+          "b_name": "mike o malley",
+          "passage": "p644d048b62a9b502",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:chris mckenna",
+          "a_name": "chris mckenna",
+          "b_id": "h:erik sommers",
+          "b_name": "erik sommers",
+          "passage": "pcc14e2492bb9ab3e",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:dan lin",
+          "a_name": "dan lin",
+          "b_id": "h:roy lee",
+          "b_name": "roy lee",
+          "passage": "pcc14e2492bb9ab3e",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:erik sommers",
+          "a_name": "erik sommers",
+          "b_id": "h:jared stern",
+          "b_name": "jared stern",
+          "passage": "pcc14e2492bb9ab3e",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:bulgaria",
+          "a_name": "bulgaria",
+          "b_id": "h:burgas province",
+          "b_name": "burgas province",
+          "passage": "pe04ec9d7ed085784",
+          "rule": "SENTENCE",
+          "score": 2.9717,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:2009",
+          "a_name": "2009",
+          "b_id": "h:sundazed records",
+          "b_name": "sundazed records",
+          "passage": "p45d570e932ed1a17",
+          "rule": "SENTENCE",
+          "score": 2.9445,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:megaris",
+          "a_name": "megaris",
+          "b_id": "h:pegae",
+          "b_name": "pegae",
+          "passage": "p79da14abfd5f3919",
+          "rule": "SENTENCE",
+          "score": 2.9445,
+          "sentence": 5
+        },
+        {
+          "a_id": "h:1972",
+          "a_name": "1972",
+          "b_id": "h:columbia records",
+          "b_name": "columbia records",
+          "passage": "pffc0c789f4909115",
+          "rule": "SENTENCE",
+          "score": 2.9445,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:clay township",
+          "a_name": "clay township",
+          "b_id": "h:lake emma township",
+          "b_name": "lake emma township",
+          "passage": "p1647f72d910bd8e9",
+          "rule": "SENTENCE",
+          "score": 2.9312,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:kakk",
+          "a_name": "kakk",
+          "b_id": "h:kdkk",
+          "b_name": "kdkk",
+          "passage": "p58743956a5008e68",
+          "rule": "SENTENCE",
+          "score": 2.9312,
+          "sentence": 2
+        },
+        {
+          "a_id": "h:870 am",
+          "a_name": "870 am",
+          "b_id": "h:radio station",
+          "b_name": "radio station",
+          "passage": "p58743956a5008e68",
+          "rule": "SENTENCE",
+          "score": 2.9055,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:academy award",
+          "a_name": "academy award",
+          "b_id": "h:grammy",
+          "b_name": "grammy",
+          "passage": "pcab6da8715497095",
+          "rule": "SENTENCE",
+          "score": 2.9055,
+          "sentence": 3
+        },
+        {
+          "a_id": "h:ankara",
+          "a_name": "ankara",
+          "b_id": "h:military officer",
+          "b_name": "military officer",
+          "passage": "p5c03a99c875330a4",
+          "rule": "SENTENCE",
+          "score": 2.8929,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:moby grape 69",
+          "a_name": "moby grape 69",
+          "b_id": "h:wow",
+          "b_name": "wow",
+          "passage": "pffc0c789f4909115",
+          "rule": "SENTENCE",
+          "score": 2.8929,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:eteocles",
+          "a_name": "eteocles",
+          "b_id": "h:thebes",
+          "b_name": "thebes",
+          "passage": "p99665fd7bbdf3a66",
+          "rule": "SENTENCE",
+          "score": 2.8776,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:clay township",
+          "a_name": "clay township",
+          "b_id": "h:hubbard county roads 4",
+          "b_name": "hubbard county roads 4",
+          "passage": "p1647f72d910bd8e9",
+          "rule": "SENTENCE",
+          "score": 2.7997,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:moby grape s columbia albums",
+          "a_name": "moby grape s columbia albums",
+          "b_id": "h:wow",
+          "b_name": "wow",
+          "passage": "pffc0c789f4909115",
+          "rule": "SENTENCE",
+          "score": 2.7782,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:22 january 1561",
+          "a_name": "22 january 1561",
+          "b_id": "h:strand",
+          "b_name": "strand",
+          "passage": "p1cb577bf98523ec6",
+          "rule": "SENTENCE",
+          "score": 2.7172,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:dreams",
+          "a_name": "dreams",
+          "b_id": "h:tamyra gray",
+          "b_name": "tamyra gray",
+          "passage": "pcab6da8715497095",
+          "rule": "SENTENCE",
+          "score": 2.7172,
+          "sentence": 2
+        },
+        {
+          "a_id": "h:recording artist",
+          "a_name": "recording artist",
+          "b_id": "h:seventh",
+          "b_name": "seventh",
+          "passage": "pcab6da8715497095",
+          "rule": "SENTENCE",
+          "score": 2.6885,
+          "sentence": 3
+        },
+        {
+          "a_id": "h:london",
+          "a_name": "london",
+          "b_id": "h:strand",
+          "b_name": "strand",
+          "passage": "p1cb577bf98523ec6",
+          "rule": "SENTENCE",
+          "score": 2.652,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:season five finalist",
+          "a_name": "season five finalist",
+          "b_id": "h:season three runner up",
+          "b_name": "season three runner up",
+          "passage": "pd0d40a9bf34934ed",
+          "rule": "SENTENCE",
+          "score": 2.6432,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:1948",
+          "a_name": "1948",
+          "b_id": "h:six heads",
+          "b_name": "six heads",
+          "passage": "p2fd1f77fd491d17e",
+          "rule": "SENTENCE",
+          "score": 2.6344,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:hubbard county roads 4",
+          "a_name": "hubbard county roads 4",
+          "b_id": "h:lake emma township",
+          "b_name": "lake emma township",
+          "passage": "p1647f72d910bd8e9",
+          "rule": "SENTENCE",
+          "score": 2.6258,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:open mouth",
+          "a_name": "open mouth",
+          "b_id": "h:screaming figure",
+          "b_name": "screaming figure",
+          "passage": "p2fd1f77fd491d17e",
+          "rule": "SENTENCE",
+          "score": 2.6005,
+          "sentence": 2
+        },
+        {
+          "a_id": "h:deipyle",
+          "a_name": "deipyle",
+          "b_id": "h:diomedes",
+          "b_name": "diomedes",
+          "passage": "p79da14abfd5f3919",
+          "rule": "SENTENCE",
+          "score": 2.6005,
+          "sentence": 3
+        },
+        {
+          "a_id": "h:death of their fathers",
+          "a_name": "death of their fathers",
+          "b_id": "h:thebes",
+          "b_name": "thebes",
+          "passage": "p99665fd7bbdf3a66",
+          "rule": "SENTENCE",
+          "score": 2.5641,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:lord keeper of the great seal",
+          "a_name": "lord keeper of the great seal",
+          "b_id": "h:strand",
+          "b_name": "strand",
+          "passage": "p1cb577bf98523ec6",
+          "rule": "SENTENCE",
+          "score": 2.5523,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:polynices",
+          "a_name": "polynices",
+          "b_id": "h:thebaid",
+          "b_name": "thebaid",
+          "passage": "p99665fd7bbdf3a66",
+          "rule": "SENTENCE",
+          "score": 2.5523,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:bulgaria",
+          "a_name": "bulgaria",
+          "b_id": "h:malko tarnovo",
+          "b_name": "malko tarnovo",
+          "passage": "pe04ec9d7ed085784",
+          "rule": "SENTENCE",
+          "score": 2.5183,
+          "sentence": 0
+        },
+        {
+          "a_id": "h:coffee talk",
+          "a_name": "coffee talk",
+          "b_id": "h:kdkk",
+          "b_name": "kdkk",
+          "passage": "p58743956a5008e68",
+          "rule": "SENTENCE",
+          "score": 2.5146,
+          "sentence": 2
+        },
+        {
+          "a_id": "h:malko tarnovo",
+          "a_name": "malko tarnovo",
+          "b_id": "h:villages",
+          "b_name": "villages",
+          "passage": "pe04ec9d7ed085784",
+          "rule": "SENTENCE",
+          "score": 2.4964,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:ace young",
+          "a_name": "ace young",
+          "b_id": "h:season three runner up",
+          "b_name": "season three runner up",
+          "passage": "pd0d40a9bf34934ed",
+          "rule": "SENTENCE",
+          "score": 2.237,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:london",
+          "a_name": "london",
+          "b_id": "h:november 1949 exhibition",
+          "b_name": "november 1949 exhibition",
+          "passage": "p2fd1f77fd491d17e",
+          "rule": "SENTENCE",
+          "score": 2.1036,
+          "sentence": 1
+        },
+        {
+          "a_id": "h:diana degarmo",
+          "a_name": "diana degarmo",
+          "b_id": "h:season five finalist",
+          "b_name": "season five finalist",
+          "passage": "pd0d40a9bf34934ed",
+          "rule": "SENTENCE",
+          "score": 1.9648,
+          "sentence": 1
+        }
+      ],
+      "cause_id": "DET-REL",
+      "count": 368,
+      "counts_by_rule": {
+        "ANCHOR": 35,
+        "SENTENCE": 333
+      },
+      "listing": "priority_top_k",
+      "note": "Pairs with no edge anywhere in the graph that one passage names in the same sentence, or that include the passage title entity. Not verified as missing relations. Listed best score first; the score is a review priority, not a probability.",
+      "precision_measured": false,
+      "priority_count": 42,
+      "shown": 42,
+      "status": "candidates_unverified",
+      "title": "Possible missing relation between two nodes named together"
+    },
+    {
+      "candidates": [
+        {
+          "a_id": "h:moby grape 69",
+          "a_name": "moby grape 69",
+          "b_id": "h:moby grape",
+          "b_name": "moby grape",
+          "evidence": {
+            "host_passage": "pffc0c789f4909115",
+            "host_sentence": "Great Grape is a compilation album released by Columbia Records in 1972 that compiles songs from three of Moby Grape's Columbia albums - \"Moby Grape\", \"Wow\", and \"Moby Grape '69\".",
+            "node_passage": "p45d570e932ed1a17",
+            "node_passage_text": "The Place and the Time is a compilation album of demos, outtakes, alternative versions and live versions of songs by Moby Grape, released by Sundazed Records in 2009 in CD and double LP format.",
+            "node_passage_title": "The Place and the Time"
+          },
+          "rule": "inside_name:moby grape",
+          "score": 3.1235
+        },
+        {
+          "a_id": "h:hubbard county roads 4",
+          "a_name": "hubbard county roads 4",
+          "b_id": "h:hubbard county",
+          "b_name": "hubbard county",
+          "evidence": {
+            "host_passage": "p1647f72d910bd8e9",
+            "host_sentence": "The small community is located at the junction of Hubbard County Roads 4 and 24, within Clay Township and Lake Emma Township.",
+            "node_passage": "p1647f72d910bd8e9",
+            "node_passage_text": "Emmaville is an unincorporated community in Hubbard County, Minnesota, United States, half way between Park Rapids and Lake George. The small community is located at the junction of Hubbard County Roads 4 and 24, within Clay Township and Lake Emma Township. Through the years, population estimates have been listed between 4 and 29.",
+            "node_passage_title": "Emmaville, Minnesota"
+          },
+          "rule": "inside_name:hubbard county",
+          "score": 3.0455
+        },
+        {
+          "a_id": "h:hubbard county roads 24",
+          "a_name": "hubbard county roads 24",
+          "b_id": "h:hubbard county",
+          "b_name": "hubbard county",
+          "evidence": {
+            "host_passage": "p1647f72d910bd8e9",
+            "host_sentence": null,
+            "node_passage": "p1647f72d910bd8e9",
+            "node_passage_text": "Emmaville is an unincorporated community in Hubbard County, Minnesota, United States, half way between Park Rapids and Lake George. The small community is located at the junction of Hubbard County Roads 4 and 24, within Clay Township and Lake Emma Township. Through the years, population estimates have been listed between 4 and 29.",
+            "node_passage_title": "Emmaville, Minnesota"
+          },
+          "rule": "inside_name:hubbard county",
+          "score": 2.9348
+        },
+        {
+          "a_id": "h:malko tarnovo municipality",
+          "a_name": "malko tarnovo municipality",
+          "b_id": "h:malko tarnovo",
+          "b_name": "malko tarnovo",
+          "evidence": {
+            "host_passage": "pe04ec9d7ed085784",
+            "host_sentence": "Malko Tarnovo Municipality (Bulgarian: Община Малко Търново, \"Obshtina Malko Tarnovo\") is a municipality in Burgas Province, Bulgaria.",
+            "node_passage": "p5c03a99c875330a4",
+            "node_passage_text": "Mehmet Hayri Tarhan (1884; Tirnovadjik (Malko Tarnovo) – December 11, 1934; Ankara) was a military officer of the Ottoman Army and a general of the Turkish Army.",
+            "node_passage_title": "Mehmet Hayri Tarhan"
+          },
+          "rule": "inside_name:malko tarnovo",
+          "score": 2.415
+        },
+        {
+          "a_id": "h:francis bacon s uncle",
+          "a_name": "francis bacon s uncle",
+          "b_id": "h:francis bacon",
+          "b_name": "francis bacon",
+          "evidence": {
+            "host_passage": "p1cb577bf98523ec6",
+            "host_sentence": null,
+            "node_passage": "p2fd1f77fd491d17e",
+            "node_passage_text": "Head I is a relatively small oil and tempera on hardboard painting by the Irish-born British figurative artist Francis Bacon. Completed in 1948, it is the first in a series of six heads, the remainder of which were painted the following year in preparation for a November 1949 exhibition at the Hanover Gallery in London. Like the others in the series, it shows a screaming figure alone in a room, and focuses on the open mouth. The work shows a skull which has disintegrated on itself and is largely a formless blob of flesh. The entire upper half has disappeared, leaving only the jaw, mouth and teeth and one ear still intact. It is the first of Bacon's paintings to feature gold background railings or bars; later to become a prominent feature of his 1950s work, especially in the papal portraits where they would often appear as enclosing or cages around the figures. It is not known what influences were behind the image; most likely they were multiple – press or war photography, and critic Denis Farr detects the influence of Matthias Grünewald.",
+            "node_passage_title": "Head I"
+          },
+          "rule": "inside_name:francis bacon",
+          "score": 2.3912
+        },
+        {
+          "a_id": "h:interest in moby grape",
+          "a_name": "interest in moby grape",
+          "b_id": "h:moby grape",
+          "b_name": "moby grape",
+          "evidence": {
+            "host_passage": "pffc0c789f4909115",
+            "host_sentence": null,
+            "node_passage": "p45d570e932ed1a17",
+            "node_passage_text": "The Place and the Time is a compilation album of demos, outtakes, alternative versions and live versions of songs by Moby Grape, released by Sundazed Records in 2009 in CD and double LP format.",
+            "node_passage_title": "The Place and the Time"
+          },
+          "rule": "inside_name:moby grape",
+          "score": 1.8647
+        },
+        {
+          "a_id": "h:francis bacon s mother s sister",
+          "a_name": "francis bacon s mother s sister",
+          "b_id": "h:francis bacon",
+          "b_name": "francis bacon",
+          "evidence": {
+            "host_passage": "p1cb577bf98523ec6",
+            "host_sentence": null,
+            "node_passage": "p2fd1f77fd491d17e",
+            "node_passage_text": "Head I is a relatively small oil and tempera on hardboard painting by the Irish-born British figurative artist Francis Bacon. Completed in 1948, it is the first in a series of six heads, the remainder of which were painted the following year in preparation for a November 1949 exhibition at the Hanover Gallery in London. Like the others in the series, it shows a screaming figure alone in a room, and focuses on the open mouth. The work shows a skull which has disintegrated on itself and is largely a formless blob of flesh. The entire upper half has disappeared, leaving only the jaw, mouth and teeth and one ear still intact. It is the first of Bacon's paintings to feature gold background railings or bars; later to become a prominent feature of his 1950s work, especially in the papal portraits where they would often appear as enclosing or cages around the figures. It is not known what influences were behind the image; most likely they were multiple – press or war photography, and critic Denis Farr detects the influence of Matthias Grünewald.",
+            "node_passage_title": "Head I"
+          },
+          "rule": "inside_name:francis bacon",
+          "score": 1.5925
+        },
+        {
+          "a_id": "h:moby grape s columbia albums",
+          "a_name": "moby grape s columbia albums",
+          "b_id": "h:moby grape",
+          "b_name": "moby grape",
+          "evidence": {
+            "host_passage": "pffc0c789f4909115",
+            "host_sentence": "Great Grape is a compilation album released by Columbia Records in 1972 that compiles songs from three of Moby Grape's Columbia albums - \"Moby Grape\", \"Wow\", and \"Moby Grape '69\".",
+            "node_passage": "p45d570e932ed1a17",
+            "node_passage_text": "The Place and the Time is a compilation album of demos, outtakes, alternative versions and live versions of songs by Moby Grape, released by Sundazed Records in 2009 in CD and double LP format.",
+            "node_passage_title": "The Place and the Time"
+          },
+          "rule": "inside_name:moby grape",
+          "score": 1.4751
+        },
+        {
+          "a_id": "h:exile of diomedes",
+          "a_name": "exile of diomedes",
+          "b_id": "h:diomedes",
+          "b_name": "diomedes",
+          "evidence": {
+            "host_passage": "p79da14abfd5f3919",
+            "host_sentence": "Aegialeus' son was Cyanippus, who took the throne following the exile of Diomedes.",
+            "node_passage": "p79da14abfd5f3919",
+            "node_passage_text": "Aegialeus was identified as one of the Epigoni, who avenged their fathers' disastrous attack on the city of Thebes by retaking the city, by both Pausanias and Hellanikos. While his father was the only one of the Seven Against Thebes who did not die in the battle, Aegialeus was the only one of the leaders of the Epigoni who was killed when they retook the city. Laodamas, the son of Eteocles, killed him at Glisas, and he was buried at Pagae in Megaris. Adrastus died of grief after his son's death, and Diomedes, Adrastus' grandson by his daughter Deipyle, succeeded him. Aegialeus' son was Cyanippus, who took the throne following the exile of Diomedes. He was worshipped as a hero at Pegae in Megaris, and it was believed that his body had been conveyed thither from Thebes and been buried there",
+            "node_passage_title": "Aegialeus (King of Argos)"
+          },
+          "rule": "inside_name:diomedes",
+          "score": 0.8824
+        },
+        {
+          "a_id": "h:aegialeus death",
+          "a_name": "aegialeus death",
+          "b_id": "h:aegialeus",
+          "b_name": "aegialeus",
+          "evidence": {
+            "host_passage": "p79da14abfd5f3919",
+            "host_sentence": null,
+            "node_passage": "p79da14abfd5f3919",
+            "node_passage_text": "Aegialeus was identified as one of the Epigoni, who avenged their fathers' disastrous attack on the city of Thebes by retaking the city, by both Pausanias and Hellanikos. While his father was the only one of the Seven Against Thebes who did not die in the battle, Aegialeus was the only one of the leaders of the Epigoni who was killed when they retook the city. Laodamas, the son of Eteocles, killed him at Glisas, and he was buried at Pagae in Megaris. Adrastus died of grief after his son's death, and Diomedes, Adrastus' grandson by his daughter Deipyle, succeeded him. Aegialeus' son was Cyanippus, who took the throne following the exile of Diomedes. He was worshipped as a hero at Pegae in Megaris, and it was believed that his body had been conveyed thither from Thebes and been buried there",
+            "node_passage_title": "Aegialeus (King of Argos)"
+          },
+          "rule": "inside_name:aegialeus",
+          "score": 0.4
+        },
+        {
+          "a_id": "h:the lego batman movie",
+          "a_name": "the lego batman movie",
+          "b_id": "h:batman",
+          "b_name": "batman",
+          "evidence": {
+            "host_passage": "pcc14e2492bb9ab3e",
+            "host_sentence": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group.",
+            "node_passage": "pcc14e2492bb9ab3e",
+            "node_passage_text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes.",
+            "node_passage_title": "The Lego Batman Movie"
+          },
+          "rule": "inside_name:batman",
+          "score": 0.1193
+        },
+        {
+          "a_id": "h:the lego batman toy line",
+          "a_name": "the lego batman toy line",
+          "b_id": "h:batman",
+          "b_name": "batman",
+          "evidence": {
+            "host_passage": "pcc14e2492bb9ab3e",
+            "host_sentence": "Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie.",
+            "node_passage": "pcc14e2492bb9ab3e",
+            "node_passage_text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes.",
+            "node_passage_title": "The Lego Batman Movie"
+          },
+          "rule": "inside_name:batman",
+          "score": -0.0925
+        },
+        {
+          "a_id": "h:one of the epigoni",
+          "a_name": "one of the epigoni",
+          "b_id": "h:epigoni",
+          "b_name": "epigoni",
+          "evidence": {
+            "host_passage": "p79da14abfd5f3919",
+            "host_sentence": "Aegialeus was identified as one of the Epigoni, who avenged their fathers' disastrous attack on the city of Thebes by retaking the city, by both Pausanias and Hellanikos.",
+            "node_passage": "p99665fd7bbdf3a66",
+            "node_passage_text": "In Greek mythology, Epigoni (; from , meaning \"offspring\") are the sons of the Argive heroes who had fought and been killed in the first Theban war, the subject of the \"Thebaid\", in which Polynices and six allies (the Seven Against Thebes) attacked Thebes because Polynices' brother, Eteocles, refused to give up the throne as promised. The second Theban war, also called the war of the Epigoni, occurred ten years later, when the Epigoni, wishing to avenge the death of their fathers, attacked Thebes.",
+            "node_passage_title": "Epigoni"
+          },
+          "rule": "inside_name:epigoni",
+          "score": -0.1054
+        },
+        {
+          "a_id": "h:the war of the epigoni",
+          "a_name": "the war of the epigoni",
+          "b_id": "h:epigoni",
+          "b_name": "epigoni",
+          "evidence": {
+            "host_passage": "p99665fd7bbdf3a66",
+            "host_sentence": "The second Theban war, also called the war of the Epigoni, occurred ten years later, when the Epigoni, wishing to avenge the death of their fathers, attacked Thebes.",
+            "node_passage": "p99665fd7bbdf3a66",
+            "node_passage_text": "In Greek mythology, Epigoni (; from , meaning \"offspring\") are the sons of the Argive heroes who had fought and been killed in the first Theban war, the subject of the \"Thebaid\", in which Polynices and six allies (the Seven Against Thebes) attacked Thebes because Polynices' brother, Eteocles, refused to give up the throne as promised. The second Theban war, also called the war of the Epigoni, occurred ten years later, when the Epigoni, wishing to avenge the death of their fathers, attacked Thebes.",
+            "node_passage_title": "Epigoni"
+          },
+          "rule": "inside_name:epigoni",
+          "score": -0.1054
+        },
+        {
+          "a_id": "h:dc comics character batman",
+          "a_name": "dc comics character batman",
+          "b_id": "h:batman",
+          "b_name": "batman",
+          "evidence": {
+            "host_passage": "pcc14e2492bb9ab3e",
+            "host_sentence": "The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes.",
+            "node_passage": "pcc14e2492bb9ab3e",
+            "node_passage_text": "The Lego Batman Movie is a 2017 3D computer - animated superhero comedy film, produced by Warner Animation Group. It was directed by Chris McKay, and written by Seth Grahame - Smith, Chris McKenna, Erik Sommers, Jared Stern and John Whittington, and produced by Dan Lin, Roy Lee, Phil Lord and Christopher Miller. Based on the Lego Batman toy line, the film is an international co-production of the United States, Australia, and Denmark, and the first spin - off installment of The Lego Movie. The story focuses on the DC Comics character Batman as he attempts to overcome his greatest fear to stop the Joker's latest plan, with Will Arnett reprising his role as Batman for the film, along with Zach Galifianakis, Michael Cera, Rosario Dawson, and Ralph Fiennes.",
+            "node_passage_title": "The Lego Batman Movie"
+          },
+          "rule": "inside_name:batman",
+          "score": -0.3694
+        },
+        {
+          "a_id": "h:fantasia s performance as his favorite idol moment",
+          "a_name": "fantasia s performance as his favorite idol moment",
+          "b_id": "h:fantasia",
+          "b_name": "fantasia",
+          "evidence": {
+            "host_passage": "pcab6da8715497095",
+            "host_sentence": null,
+            "node_passage": "pcab6da8715497095",
+            "node_passage_text": "The performance of \"Summertime\" by Barrino, later known simply as \"Fantasia\", at Top 8 was widely praised, and Simon Cowell considered it as his favorite Idol moment in the nine seasons he was on the show. Fantasia and Diana DeGarmo were the last two finalists, and Fantasia was crowned as the winner. Fantasia released as her coronation single \"I Believe\", a song co-written by season one finalist Tamyra Gray, and DeGarmo released \"Dreams\". Fantasia went on to gain some successes as a recording artist, while Hudson, who placed seventh, became the only Idol contestant so far to win both an Academy Award and a Grammy.",
+            "node_passage_title": "American Idol"
+          },
+          "rule": "inside_name:fantasia",
+          "score": -1.021
+        }
+      ],
+      "cause_id": "D1-BURIED",
+      "count": 17,
+      "counts_by_rule": {
+        "constituent_one_word": 9,
+        "constituent_two_or_more_words": 8
+      },
+      "listing": "priority_top_k",
+      "note": "Exploratory. A node name holds another node's name as whole words. Precision has not been measured on this graph. On a people-labeled sample of a HippoRAG 2 graph of MuSiQue (100 links at random from 489 dev-scope candidates; not a whole-graph precision) two people, each on their own, judged 0.798 and 0.643 of the links correct: human review required; the effect of applying only the correct links was not measured. One-word names are often generic words (seen on a past graph), so check the two-or-more-word count first. Listed best score first; a link is in the priority list when it is among the top-scoring links of at least one passage of its host node.",
+      "precision_measured": false,
+      "priority_count": 16,
+      "review": "Human review required (labeled-sample precision 0.64-0.80)",
+      "review_detail": "Precision has not been measured on this graph; 0.64-0.80 is the precision two people found on a 100-link sample of another graph. Check the sentence and the node's passage before using a link.",
+      "shown": 16,
+      "status": "exploratory_precision_unlabeled",
+      "title": "Names buried inside longer node names"
+    }
+  ],
+  "input_sha256": "235706442e77339da08e62903d0f9479cd6cdb0b03b5c2b2e54698b4d733413e",
+  "limits": [
+    "Candidates are not verified errors: no one has checked them against the source text.",
+    "The precision of the D1-BURIED rule has not been measured on this graph. On a people-labeled sample (100 links drawn at random from 489 dev-scope candidates of a HippoRAG 2 graph of MuSiQue; not the precision of a whole graph), two people, each on their own, judged 0.798 [0.708, 0.865] and 0.643 [0.544, 0.731] of the links correct (Wilson 95% intervals; Cohen's kappa 0.514): human review required. The effect of applying only the correct links was not measured (docs/results-d1-precision-20261123.md).",
+    "DET-REL precision is known only from a people-checked sample; this report does not contain one.",
+    "No question was read: the report says nothing about which breaks matter for any question.",
+    "The default list is a priority review list: each passage keeps its best-scoring candidates (triage rule triage_v1, set by rule, exploratory). Candidates outside it are counted, not listed; --all-candidates lists every one. On a past dev graph this rule did not catch more of the known missing relations than a random order did (docs/results-det-triage-dev-20261122.md)."
+  ],
+  "params": {
+    "d1_variant": "names_only_v1",
+    "listing": "priority_top_k",
+    "max_candidates": 200,
+    "passages_given": true,
+    "tool": "diagnose/3",
+    "top_k": 3,
+    "triage_rule": "triage_v1"
+  },
+  "run_id": "65ec0a4d6d2ed3c3be561c9e9c7d83a8698c3f80fc3968dd088bdc0a73cf97b0",
+  "schema": "hopmend-diagnose-report/2",
+  "stats": {
+    "degree": {
+      "max": 22,
+      "mean": 1.8831168831168832,
+      "median": 1.0,
+      "min": 1,
+      "p90": 3.0,
+      "p99": 10.0
+    },
+    "edges": 149,
+    "isolated_nodes": 0,
+    "isolated_share": 0.0,
+    "nodes": 154,
+    "passage_coverage": 1.0,
+    "passages_total": 14,
+    "passages_with_nodes": 14,
+    "self_loops": 0
+  }
+}

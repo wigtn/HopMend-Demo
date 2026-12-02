@@ -1,0 +1,31 @@
+# Files that may enter the install package. One repository path per line; `*` matches inside one path segment, `**` any depth.
+# Only tracked files are taken (git ls-files). Symbolic links, absolute paths and `..` are refused even when listed.
+# Only the modules the HopMend server imports are listed: the research and v8-era modules are not part of the install package.
+LICENSE
+NOTICE
+packaging/pyproject.toml
+packaging/INSTALL.md
+src/edgeprobation/__init__.py
+src/edgeprobation/contracts.py
+src/edgeprobation/hopmend/__init__.py
+src/edgeprobation/hopmend/analyze.py
+src/edgeprobation/hopmend/analyze_example.py
+src/edgeprobation/hopmend/api.py
+src/edgeprobation/hopmend/audit.py
+src/edgeprobation/hopmend/contracts.py
+src/edgeprobation/hopmend/contracts_guard.py
+src/edgeprobation/hopmend/detect.py
+src/edgeprobation/hopmend/diagnose.py
+src/edgeprobation/hopmend/fixture_audit.py
+src/edgeprobation/hopmend/graph.py
+src/edgeprobation/hopmend/reach.py
+src/edgeprobation/hopmend/repair_export.py
+src/edgeprobation/hopmend/repair_service.py
+src/edgeprobation/hopmend/sample_fixture.py
+src/edgeprobation/hopmend/serve.py
+src/edgeprobation/hopmend/state_adapter.py
+src/edgeprobation/hopmend/triage.py
+src/edgeprobation/loop/__init__.py
+src/edgeprobation/loop/impact.py
+src/edgeprobation/loop/state.py
+src/edgeprobation/loop/transaction.py

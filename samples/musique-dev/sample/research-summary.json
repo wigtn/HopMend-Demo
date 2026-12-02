@@ -1,0 +1,75 @@
+{
+ "metrics": [
+  {
+   "basis": "additional_analysis",
+   "caveats": [
+    "P1_ADJUDICATOR_DELEGATED",
+    "P1_NEW_UNSURE",
+    "S2_PRE_DETECTOR_PROPOSALS",
+    "SUBSET_ONLY"
+   ],
+   "dataset": "musique-hippo",
+   "denominator": 143,
+   "evidence": {
+    "commit": "913e4aa4539e143ac568d40423f3aca9b9bb88d6",
+    "path": "docs/results-p3-20261121.md",
+    "sha256": "1103e44707669abf08c9268f543af62c2eb6aecbcf4e7ba61ea241f734b019fc"
+   },
+   "generator": {
+    "generator_id": "74a10c900ce7d135c30575d63d77301bb3739350e0d2e2e741ea56f0ec366c14",
+    "name": "s2_anchor_reread",
+    "version": "2026-10-27"
+   },
+   "metric_id": "p3_precision",
+   "numerator": 109,
+   "scope": {
+    "analysis": "additional",
+    "repair_kind": "R2_ADD",
+    "sample_key_sha256": "1d328e807d3d34d1e74226cd397d863233d38d3c29aa2e2f6d70d3025bfd8abd"
+   },
+   "split": "p3-sample",
+   "status": "failed",
+   "subject": "K5",
+   "value": 0.7622,
+   "variant": "labeler:L1",
+   "version": "check_labels"
+  },
+  {
+   "basis": "additional_analysis",
+   "caveats": [
+    "P1_ADJUDICATOR_DELEGATED",
+    "P1_NEW_UNSURE",
+    "S2_PRE_DETECTOR_PROPOSALS",
+    "SUBSET_ONLY"
+   ],
+   "dataset": "musique-hippo",
+   "denominator": 150,
+   "evidence": {
+    "commit": "913e4aa4539e143ac568d40423f3aca9b9bb88d6",
+    "path": "docs/results-p3-20261121.md",
+    "sha256": "1103e44707669abf08c9268f543af62c2eb6aecbcf4e7ba61ea241f734b019fc"
+   },
+   "generator": {
+    "generator_id": "74a10c900ce7d135c30575d63d77301bb3739350e0d2e2e741ea56f0ec366c14",
+    "name": "s2_anchor_reread",
+    "version": "2026-10-27"
+   },
+   "metric_id": "p3_precision",
+   "numerator": 107,
+   "scope": {
+    "analysis": "additional",
+    "repair_kind": "R2_ADD",
+    "sample_key_sha256": "1d328e807d3d34d1e74226cd397d863233d38d3c29aa2e2f6d70d3025bfd8abd"
+   },
+   "split": "p3-sample",
+   "status": "failed",
+   "subject": "K5",
+   "value": 0.7133,
+   "variant": "labeler:L2",
+   "version": "check_labels"
+  }
+ ],
+ "run_id": "hm-3c80baad7c31994b",
+ "schema": "hopmend-research-summary/1",
+ "summary_revision": 2
+}

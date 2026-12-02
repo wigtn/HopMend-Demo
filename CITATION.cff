@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use HopMend, please cite it using the metadata below. Hyeong-seob Kim and Hyeonsang Kim are co-first authors; Hyeong-seob Kim is the corresponding author."
+type: software
+title: "HopMend: Diagnosing and Reversibly Repairing Multi-hop Breaks in LLM-Built Knowledge Graphs"
+abstract: >-
+  HopMend finds where multi-hop chains break in knowledge graphs that an LLM
+  built from documents, and attributes each break to a cause using gold
+  evidence. It measures how much of each break different graph readers
+  (PPR retrieval, a link-following agent, a fixed-path workflow query)
+  absorb, and repairs only what they cannot cross. Repairs are entity merges
+  and added relations; each repair type is applied automatically only if its
+  precision passes a human-labeled gate, and every repair can be reverted on
+  its own.
+authors:
+  - family-names: Kim
+    given-names: Hyeong-seob
+    affiliation: WIGTN
+  - family-names: Kim
+    given-names: Hyeonsang
+    affiliation: WIGTN
+  - family-names: Son
+    given-names: Sang-Woo
+    affiliation: WIGTN
+  - family-names: Cho
+    given-names: Hyun-woo
+    affiliation: WIGTN
+repository-code: "https://github.com/wigtn/HopMend"
+license: Apache-2.0
+keywords:
+  - knowledge graph
+  - multi-hop question answering
+  - graph repair
+  - retrieval-augmented generation
+  - LLM

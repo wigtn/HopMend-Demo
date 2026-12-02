@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgeprobation"
+version = "0.1.0"
+description = "HopMend: cache-mode server and synthetic sample for the demo"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+demo = [
+  "fastapi==0.116.1",
+  "pydantic==2.13.4",
+  "uvicorn==0.35.0",
+]
+
+[project.scripts]
+hopmend = "edgeprobation.hopmend.serve:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+edgeprobation = ["hopmend/static/*", "hopmend/static/assets/*"]

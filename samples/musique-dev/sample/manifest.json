@@ -1,0 +1,87 @@
+{
+ "adapter_version": "dev-hippo-subgraph/1",
+ "base_state_hash": "3d83abd04818582de2b7873a170acb726e470ae7451402d3286679fee35e2278",
+ "files": {
+  "chains.jsonl": {
+   "count": 7,
+   "sha256": "063f0960b662595dbac37b5d3687c4a21228d225d2ba77086914f7b459da5d1b",
+   "unit": "rows"
+  },
+  "graph-view.json": {
+   "count": 317,
+   "sha256": "d2575c266899be657e5d779fb23ac1c195ed345f43e6341e9e39328e403af16e",
+   "unit": "items"
+  },
+  "mapping.json": {
+   "count": 303,
+   "sha256": "ba4c68300c5e224820224b02d79c6684fb1c5363ec436b6b5e237d9de856973a",
+   "unit": "items"
+  },
+  "proposals.jsonl": {
+   "count": 2,
+   "sha256": "28c3213a0dae66bcc65e53b0bc03cbf6b41f68a9ed2a7fa22e2317cd17afeb3c",
+   "unit": "rows"
+  },
+  "research-summary.json": {
+   "count": 2,
+   "sha256": "82ef2408ed03c339e4b1f962f6a53659d222d7854091d3e67bb2747845ae9b44",
+   "unit": "items"
+  }
+ },
+ "generators": [
+  {
+   "generator_id": "38a7b20457ae5bb8454f2172d0fb66501e9394e802ed7480f4b4ecf0b33bfb38",
+   "input_sha256": "ce5817b5defd32e83fcbb768f20329bcde2092f9d0dd7b0204897d6065784c73",
+   "method": "manual",
+   "name": "author-written",
+   "params_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "version": "2026-12-02"
+  },
+  {
+   "generator_id": "74a10c900ce7d135c30575d63d77301bb3739350e0d2e2e741ea56f0ec366c14",
+   "input_sha256": "9564468e1ec2f2de9c527843d35dd82c0a81a1bdbefe66f4ea48d59f1c01f906",
+   "method": "s2_anchor_reread",
+   "name": "s2_anchor_reread",
+   "params_sha256": "632ff07aac13df0567a1f3ed5229a207b66c72f837ff37d6a4fd0bf66b55c6af",
+   "version": "2026-10-27"
+  }
+ ],
+ "judgment_scope": "exported-subgraph",
+ "provenance": {
+  "dev_qids_sha256": "05ea58e0a22a271558515d724c84b64524ac8a22493ef8ba4ef875c51486a87f",
+  "inputs": [
+   {
+    "path": "musique/hipporag2-graph.jsonl",
+    "sha256": "e25aed2271f3ca558570ca1d0733aca13b41ec5f02abb5133189b49191794c18"
+   },
+   {
+    "path": "musique/hipporag2-openie.jsonl",
+    "sha256": "c19f92b25ca4b05ab96aa32f785b1998b796891e4de10d0a673c9f92ed600173"
+   },
+   {
+    "path": "musique/passages.jsonl",
+    "sha256": "a150506f6bf1ecbeb9374a9100abff7b3a901973e084d9d8da7d3ae97ccd1452"
+   },
+   {
+    "path": "musique/questions.jsonl",
+    "sha256": "22940eca9c744daeb3d2cee98eccf48cb12654b8acf2de82f069d85bb7fe0303"
+   },
+   {
+    "path": "musique/s2-anchor-reread-edges.jsonl",
+    "sha256": "9564468e1ec2f2de9c527843d35dd82c0a81a1bdbefe66f4ea48d59f1c01f906"
+   },
+   {
+    "path": "musique/scorer-rows-dev7.jsonl",
+    "sha256": "ed97bf28d3f34511621a3ef725a76b9d90b04050a2d994783a19369ec9471b18"
+   }
+  ],
+  "selection_seed": 20261121,
+  "tool_commit": "913e4aa4539e143ac568d40423f3aca9b9bb88d6"
+ },
+ "run_id": "hm-3c80baad7c31994b",
+ "sample": true,
+ "schema": "hopmend-sample-manifest/1",
+ "source": "dev-sample",
+ "source_graph_hash": "d51c982e030435a0f42c1354184eb82d932c481759f9f035dc9ac6559d4e8228",
+ "synthetic": false
+}
