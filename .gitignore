@@ -6,7 +6,7 @@
 __pycache__/
 *.py[cod]
 demo/node_modules/
-demo/dist/
+# demo/dist is tracked (2026-12-02): the built screens ship with the source so that `pip install` alone serves them without Node.
 
 # SHACL pilot: local corpora and generated run artifacts (not publication assets)
 data/

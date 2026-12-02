@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use HopMend, please cite it using the metadata below. Hyeong-seob Kim and Hyeonsang Kim are co-first authors; Hyeong-seob Kim is the corresponding author."
 type: software
-title: "HopMend: Diagnosing and Reversibly Repairing Multi-hop Breaks in LLM-Built Knowledge Graphs"
+title: "HopMend: A Diagnostic Workbench for Multi-hop Breaks in LLM-Built Knowledge Graphs"
 abstract: >-
   HopMend finds where multi-hop chains break in knowledge graphs that an LLM
   built from documents, and attributes each break to a cause using gold
@@ -15,16 +15,24 @@ authors:
   - family-names: Kim
     given-names: Hyeong-seob
     affiliation: WIGTN
+    city: Seoul
+    country: KR
   - family-names: Kim
     given-names: Hyeonsang
     affiliation: WIGTN
+    city: Seoul
+    country: KR
   - family-names: Son
     given-names: Sang-Woo
     affiliation: WIGTN
+    city: Seoul
+    country: KR
   - family-names: Cho
     given-names: Hyun-woo
     affiliation: WIGTN
-repository-code: "https://github.com/wigtn/HopMend"
+    city: Seoul
+    country: KR
+repository-code: "https://github.com/wigtn/HopMend-Demo"
 license: Apache-2.0
 keywords:
   - knowledge graph

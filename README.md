@@ -1,13 +1,14 @@
 # HopMend
 
 ```bash
-pip install -e '.[demo]'                 # Python 3.11 or newer
-(cd demo && npm ci && npm run build)     # builds the screens once (Node 20.19+ or 22.12+)
+git clone https://github.com/wigtn/HopMend-Demo.git
+cd HopMend-Demo
+pip install -e '.[demo]'                 # Python 3.11 or newer; no Node needed, the screens ship built in demo/dist
 hopmend                                  # opens the MuSiQue development sample on http://127.0.0.1:8830/hopmend
 ```
 
-In a new virtual environment on an Apple M5 Pro these three lines took 8 seconds to the first page (install 4.3 s, screens 2.5 s, server start
-0.9 s), with the package caches of pip and npm already filled; a first download takes longer and was not measured.
+With a new home folder, a new virtual environment, an empty pip cache and no Node on the PATH, install to first screen took 11.8 s
+(Python 3.12, measured 2026-12-02).
 
 HopMend is a workbench for a knowledge graph that an LLM built from documents. With gold multi-hop chains it shows at which hop a chain
 breaks and for which cause, previews a proposed repair, applies it only after a person approves it, and reverts any applied repair on its own.
@@ -42,16 +43,18 @@ Python 3.12 or 3.13 (the supported range of the CI; `pyproject.toml` allows 3.11
 pip install -e '.[demo]'
 ```
 
+Node is not needed: the screens ship built in `demo/dist`. Node is needed only to [rebuild the screens](#optional-rebuild-the-screens).
+
 ## Run the demo
 
 ```bash
-(cd demo && npm ci && npm run build)     # builds the screens once (Node 20.19 or newer in the 20 line, or 22.12 or newer; this is the engine range of Vite 7.3.7 in `demo/package-lock.json`)
 hopmend                                  # serves the MuSiQue development sample on http://127.0.0.1:8830/hopmend
 hopmend --synthetic                      # or: a small invented sample
 ```
 
-The server binds to 127.0.0.1 only; no network and no model are used. Run `hopmend` from the repository folder (or after `pip install -e`,
-from anywhere): it opens `samples/musique-dev/sample` and keeps approvals in a temporary folder that is removed when the server stops.
+The server binds to 127.0.0.1 only; no network and no model are used. Run `hopmend` from the repository folder: it opens
+`samples/musique-dev/sample`, serves the screens from `demo/dist` and keeps approvals in a temporary folder that is removed when the server
+stops. Started from another folder after `pip install -e`, it still finds the sample but not the screens; add `--static-dir <repository>/demo/dist`.
 Every screen carries the banner "MuSiQue development sample: real data, development questions only".
 
 What the MuSiQue development sample holds: seven chains (two connected, two broken by a missing relation, two by a mention boundary error,
@@ -64,7 +67,16 @@ The other six chains, the two with a proposal among them, have the same verdict 
 `hopmend diagnose` on the same sub-graph (`samples/musique-dev/diagnose-report.json`): candidates for review, not verified errors.
 
 `--synthetic` builds a small invented sample in a temporary folder.
-Without a built `demo/dist`, the API still runs and the screens are missing; pass `--static-dir <dir>` to point at another build.
+Without `demo/dist`, the API still runs and the screens are missing; pass `--static-dir <dir>` to point at another build.
+
+## Optional: rebuild the screens
+
+The files in `demo/dist` are the build of `demo/src` in the same commit. Rebuild them only after you change `demo/src` (Node 20.19 or newer
+in the 20 line, or 22.12 or newer; this is the engine range of Vite 7.3.7 in `demo/package-lock.json`):
+
+```bash
+(cd demo && npm ci && npm run build)     # writes demo/dist
+```
 
 ## Use your own graph
 
