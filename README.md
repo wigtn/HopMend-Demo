@@ -239,7 +239,9 @@ The decision rules of the study were fixed in the private repository before any 
 | PRG-10 merge | commit `ff01b0c4114b88dd78b104db2f572a6ce2903e16` |
 | PRG-09-2 addendum merge | commit `3652ad37cbece21fc9cc9cc63622c9b1bb1b440d` |
 
-These references are given so that the order of events can be audited on request. Their content is not part of this repository.
+These references are given so that the order of events can be audited on request. The registration document that held the rules at the
+freeze is published as it was at that tag in [`docs/registration/`](docs/registration/) (byte-for-byte, with its sha256);
+the other private files are not part of this repository.
 
 ## License
 
