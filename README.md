@@ -231,13 +231,18 @@ PYTHONPATH=src python -m unittest discover tests
 
 ## Pre-registration reference
 
-The decision rules of the study were fixed in the private repository before any judgment run. They can be checked there by commit hash or tag:
+The decision rules of the study were written in dated additions to a registration document in the private repository. The rules for
+the judgments the paper reports (additions 8 and 9, 2026-11-03 to 2026-11-05) were written before any final-split result, and after the
+MuSiQue merge and re-extraction results from which the paper starts. The document was frozen on 2026-11-21, after the first final-split
+result had been committed that day. Three later rules were merged after the freeze; the heading of each names the run it precedes.
+These can be checked there by commit hash or tag:
 
 | Item | Reference (private repository) |
 |---|---|
 | Pre-registration freeze | tag `prereg-frozen-20261121` (commit `2ea0d7a5d7220309a7996ba3e70d6781c0eeff2a`) |
 | PRG-10 merge | commit `ff01b0c4114b88dd78b104db2f572a6ce2903e16` |
 | PRG-09-2 addendum merge | commit `3652ad37cbece21fc9cc9cc63622c9b1bb1b440d` |
+| PRG-09-2 second addendum merge | commit `ec8c5751121e070617db5a5db636aa7a5b913a61` |
 
 These references are given so that the order of events can be audited on request. The registration document that held the rules at the
 freeze is published as it was at that tag in [`docs/registration/`](docs/registration/) (byte-for-byte, with its sha256);
