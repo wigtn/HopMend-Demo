@@ -65,10 +65,18 @@ def summarize(results: list[dict]) -> dict:
             "workflow_query_success": sum(1 for r in defined if r["BOTH"])}
 
 
-def global_alignment(auditor, names: set[str]) -> dict[str, bool]:
-    """Whether some node anywhere in the graph names the entity (folded equality with a node name or form)."""
-    from edgeprobation.hopmend.audit import fold
+def global_name_keys(auditor) -> set[str]:
+    """The folded names and forms of every node in the graph (the key set of global_alignment)."""
     keys = set()
     for nid in auditor.g.nodes:
         keys |= auditor.node_names(nid)
+    return keys
+
+
+def global_alignment(auditor, names: set[str], keys: set[str] | None = None) -> dict[str, bool]:
+    """Whether some node anywhere in the graph names the entity (folded equality with a node name or form).
+    `keys`: global_name_keys(auditor), when the caller already has it."""
+    from edgeprobation.hopmend.audit import fold
+    if keys is None:
+        keys = global_name_keys(auditor)
     return {n: fold(n) in keys for n in names}

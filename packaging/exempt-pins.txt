@@ -12,8 +12,14 @@
 # no forbidden word in it, before or after. A stored retry response written before that field existed gets state_hash_before from
 # the event's ledger entry in memory (the stored file is not rewritten). A new event is stored under an id that also binds its proposal
 # (apply) or the event it reverts (revert); ids on disk are read as stored. Needs the first author's confirmation.
-edgeprobation/hopmend/contracts.py f39175037e2849c1a40f55c6dc026506f678d623939f8e47cbdb6936f7c7726d
+# Re-pinned 2026-12-05: contracts.py gained two optional graph-view node fields, relation_only_passage_ids (passages a node is listed in
+# only for a relation's mentions; the scorer does not count them) with a check that they are listed passages, and type (the
+# loader's entity type). The scan names no new word in it (compared with the 2026-12-02 bytes). Needs the first author's confirmation.
+edgeprobation/hopmend/contracts.py 3e4dfca2d537a516bfc10c614bd1d5ecd2825f8cc380541ecb4cfec458b7cafe
 edgeprobation/hopmend/contracts_guard.py 2ab95000f001cce3b3e4c9ee31f0cfd0041fcb7c3ea5fd43d89390dbbb0ca873
 edgeprobation/hopmend/repair_service.py 2eda358226dc71e2236d5745d6c4df95b1d191b3b5adafc4c2fbc71281a515e3
 edgeprobation/hopmend/sample_fixture.py 479df969d35391133dcdcd69e7f4e946d27e381757bc6a84b9d5c63a7225b986
-edgeprobation/hopmend/state_adapter.py 6faa4a7c4041deed41bf736f648a634883ce7e534f86ed726ea058532e06c6e8
+# Re-pinned 2026-12-05: state_adapter.py builds its node-name and node-passage tables once (state_edge_ids takes the name table as an
+# optional argument) instead of searching the node list for every relation; the State it builds is unchanged. The scan names no new
+# word in it. Needs the first author's confirmation.
+edgeprobation/hopmend/state_adapter.py d51dcc7b4949fc3f35f25f699bb4416aeaa0e6de6d5fe97e75b67e484adf600c

@@ -200,9 +200,14 @@ def _edge_id(s: str, rel: str, o: str) -> str:
 def graph_view(g, passages: dict, keep: set | None, notes: Counter) -> tuple[list, list, dict]:
     """View nodes and edges of a loaded graph, and {view edge id: [subject id, relation, object id]} for the mapping.
 
-    keep: None for the whole graph, or the passage ids the view is cut down to. Every change to what the files say is counted in notes."""
+    keep: None for the whole graph, or the passage ids the view is cut down to. Every change to what the files say is counted in notes.
+    A relation's passages are added to its end nodes so that the State has the mentions the relation needs; a passage a node gets only
+    this way is also listed in the node's relation_only_passage_ids, and the scorer does not count the node as a member of it
+    (fixture_audit.view_membership): membership stays what the loader read, as in the audit CLI. A node's entity type, when the loader
+    has one, is kept as `type`."""
     known = set(passages) if keep is None else set(passages) & keep
     node_p = {nid: set(n.passages) for nid, n in g.nodes.items()}
+    own_p = {nid: set(ps) for nid, ps in node_p.items()}
     with_rel: set[tuple[str, str]] = set()
     edges, facts = {}, {}
     for e in g.edges:
@@ -241,7 +246,13 @@ def graph_view(g, passages: dict, keep: set | None, notes: Counter) -> tuple[lis
         name = n.name if _str(n.name) and name_use[n.name] == 1 else nid
         if name != n.name:
             notes["nodes_shown_by_id_name_not_unique"] += 1
-        nodes.append({"node_id": nid, "name": name, "aliases": [], "passage_ids": pids})
+        row = {"node_id": nid, "name": name, "aliases": [], "passage_ids": pids}
+        relation_only = sorted(set(pids) - own_p[nid])
+        if relation_only:
+            row["relation_only_passage_ids"] = relation_only
+        if _str(n.type):
+            row["type"] = n.type          # the loader's entity type (LightRAG); the scorer's person rule reads it
+        nodes.append(row)
     return nodes, [edges[k] for k in sorted(edges)], facts
 
 
@@ -426,10 +437,11 @@ def build(graph: str | Path, builder: str, passages: str | Path, chains: str | P
         gen["generator_id"] = C.generator_id(gen)
         generators = [gen]
         props = read_proposals(Path(proposals), psg, gold, nodes, state, run_id, base_hash, gen)
+    names = {n["node_id"]: n["name"] for n in nodes}
     mapping = {"schema": C.SCHEMA_MAPPING, "run_id": run_id,
                "nodes": [{"source_id": n["node_id"], "view_id": n["node_id"], "state_node_id": n["node_id"]} for n in nodes],
                "edges": [{"source_fact_id": json.dumps(facts[e["edge_id"]], ensure_ascii=False), "view_edge_id": e["edge_id"], "passage_id": p,
-                          "state_edge_id": s} for e in edges for p, s in state_edge_ids(view, e).items()]}
+                          "state_edge_id": s} for e in edges for p, s in state_edge_ids(view, e, names).items()]}
     summary_doc = {"schema": C.SCHEMA_SUMMARY, "run_id": run_id, "summary_revision": 1, "metrics": []}   # no research figure belongs to a user's sample
     texts = {"graph-view.json": _js(view), "chains.jsonl": _jl(rows), "proposals.jsonl": _jl(props), "mapping.json": _js(mapping),
              "research-summary.json": _js(summary_doc)}

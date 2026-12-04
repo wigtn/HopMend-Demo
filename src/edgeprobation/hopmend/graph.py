@@ -40,6 +40,11 @@ HIPPO_PREFIX = "h:"
 GRAPHML_NS = "{http://graphml.graphdrawing.org/xmlns}"
 LIGHTRAG_SEP = "<SEP>"
 LIGHTRAG_TRUNCATION_MARK = "...truncated...(KEEP Old)"
+# LightRAG appends one of these tokens when it cuts a file_path list at MAX_FILE_PATHS (lightrag-hku 1.5.7: "KEEP Old" and "FIFO"
+# from the merge path, "KEEP n/N" or "FIFO n/N" from the rebuild path). Any other token holding the placeholder is an unknown mark:
+# it is dropped with a warning, never kept as a passage id.
+LIGHTRAG_TRUNCATION_PLACEHOLDER = "...truncated..."
+_TRUNCATION_KNOWN = re.compile(r"^\.\.\.truncated\.\.\.\((?:KEEP Old|FIFO|(?:KEEP|FIFO) \d+/\d+)\)$")
 _CHUNK_ID = re.compile(r"^(?P<passage>.+)-chunk-\d+$")
 _NON_ALNUM = re.compile(r"[^a-z0-9 ]")
 
@@ -498,14 +503,19 @@ def _rate(num: int, den: int) -> float | str:
 
 
 # ---------- LightRAG (judgment B) ----------
-def _split_sep(value: str | None) -> tuple[list[str], bool]:
-    """``<SEP>``-separated tokens without empty ones, and whether LightRAG's truncation mark was present."""
+def _split_sep(value: str | None, unknown_marks: list[str] | None = None) -> tuple[list[str], bool]:
+    """``<SEP>``-separated tokens without empty ones, and whether a LightRAG truncation mark was present.
+
+    A token holding the truncation placeholder is a mark, never a passage id: the known forms (``KEEP Old``, ``FIFO``,
+    ``KEEP n/N``, ``FIFO n/N``) are dropped silently, any other form is dropped and appended to ``unknown_marks``."""
     toks: list[str] = []
     truncated = False
     for tok in (value or "").split(LIGHTRAG_SEP):
-        if LIGHTRAG_TRUNCATION_MARK in tok:
+        if LIGHTRAG_TRUNCATION_PLACEHOLDER in tok:
             truncated = True
-            tok = tok.replace(LIGHTRAG_TRUNCATION_MARK, "")
+            if not _TRUNCATION_KNOWN.match(tok.strip()) and unknown_marks is not None:
+                unknown_marks.append(tok)
+            continue
         if tok:
             toks.append(tok)
     return toks, truncated
@@ -526,7 +536,7 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
 
     Reads ``graph_chunk_entity_relation.graphml`` with ``iterparse``. Node id is the graphml node id (equal to
     ``entity_id``; a mismatch is counted). Node passages come from ``file_path`` (``<SEP>``-separated passage ids).
-    Nodes whose ``file_path`` carries LightRAG's truncation mark get the full list from
+    Nodes whose ``file_path`` carries a LightRAG truncation mark (any form; an unknown form is warned about) get the full list from
     ``kv_store_entity_chunks.json`` (chunk id ``<passage_id>-chunk-NNN``); only graphml nodes are looked up, so
     entities that exist only in the store (written after the graphml) are ignored and listed in meta. A store
     entry updated after the newest graphml ``created_at`` is flagged, because it may hold chunks the graphml
@@ -547,6 +557,7 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
     raw_edges: list[tuple[str, str, dict[str, str], list[str]]] = []
     truncated_nodes: dict[str, list[str]] = {}
     truncated_edges: list[str] = []
+    unknown_marks: list[str] = []
     id_mismatch: list[str] = []
     edgedefault = None
     snapshot = None
@@ -564,7 +575,7 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
                 a = _graphml_attrs(el, keys, where)
                 if a.get("entity_id", nid) != nid:
                     id_mismatch.append(nid)
-                toks, trunc = _split_sep(a.get("file_path"))
+                toks, trunc = _split_sep(a.get("file_path"), unknown_marks)
                 if trunc:
                     truncated_nodes[nid] = toks
                 raw_nodes[nid] = {"attrs": a, "passages": toks}
@@ -575,7 +586,7 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
                 if not s or not o:
                     raise GraphLoadError(f"{where}: edge without source/target")
                 a = _graphml_attrs(el, keys, where)
-                toks, trunc = _split_sep(a.get("file_path"))
+                toks, trunc = _split_sep(a.get("file_path"), unknown_marks)
                 if trunc:
                     truncated_edges.append(f"{s} -- {o}")
                 raw_edges.append((s, o, a, toks))
@@ -587,6 +598,9 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
         raise GraphLoadError(f"{where}: graphml parse error ({exc})") from exc
 
     warnings: list[str] = []
+    if unknown_marks:
+        warnings.append(f"{len(unknown_marks)} file_path tokens hold an unknown truncation mark (dropped, not read as passage ids): "
+                        f"{sorted(set(unknown_marks))[:3]}")
     recovery: dict[str, Any] = {"truncated_nodes": sorted(truncated_nodes), "store": None, "per_node": {},
                                 "unrecovered": [], "store_entities_not_in_graphml": [],
                                 "recovered_after_graphml_snapshot": [], "graphml_snapshot_created_at": snapshot}
@@ -708,6 +722,7 @@ def load_lightrag(dir: str | Path, passages_path: str | Path | None = None) -> G
             "unknown_passage_ids_edges": len(unknown_edge),
             "truncated_nodes": len(truncated_nodes),
             "truncated_edges": len(truncated_edges),
+            "unknown_truncation_marks": len(unknown_marks),
             "entity_id_mismatch": len(id_mismatch),
             "edge_passage_endpoint_pairs_not_in_node_passages": len(missing_on_endpoint),
             "edge_passage_endpoint_pairs_not_in_node_passages_before_recovery": missing_before_recovery,

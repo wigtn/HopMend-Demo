@@ -295,9 +295,54 @@ def summarize(rows: list[dict]) -> dict:
             "two_step_only_hops": sum(1 for r in ok for h in r["hops"] if h.get("two_step_only"))}
 
 
-def run(graph, chains: list[dict], passages: dict[str, str], dataset: str, failed=None, two_step=True, version: str = "v1") -> dict:
-    aud = Auditor(graph, passages, dataset, failed, version)
-    rows = [aud.chain(c, two_step) for c in chains]
+# The scorer the workbench runs (hopmend analyze, the repair service, the sample export). The reported LightRAG results are scorer v2
+# (the reported HippoRAG 2 results are v1). On the shipped HippoRAG 2 samples v1 and v2 give the same verdicts (v2 rows only add the
+# scorer_version field); on the 83-chain HippoRAG 2 development sub-graph of the cost measurement one chain's causes differ (v2 aligns
+# a name variant that v1 marks K0; the chain stays broken).
+WORKBENCH_SCORER = "v2"
+
+
+def failed_passages(graph) -> set[str]:
+    """Passages of the graph's passage universe with no node at all: their hops get K10."""
+    return set(graph.passages) - set(graph.passage_nodes)
+
+
+def chain_names(c: dict) -> set[str]:
+    """The gold entity names of a chain's scorable hops (the names reach looks up)."""
+    return {x for h in c["hops"] if h.get("a") for x in (h["a"], h["b"])}
+
+
+class Judge:
+    """The one scoring entry point shared by the audit CLI and the workbench (analyze, the repair service, the sample export):
+    the cause auditor and reach on one graph. `chain(c)` is the scorer row of `c` with its reach under "reach", exactly the row the
+    audit CLI writes to rows.jsonl. failed=None takes the passages with no node (failed_passages)."""
+
+    def __init__(self, graph, passages: dict[str, str], dataset: str, version: str, two_step: bool = True, failed=None):
+        self.graph, self.two_step = graph, two_step
+        self.aud = Auditor(graph, passages, dataset, failed_passages(graph) if failed is None else set(failed), version)
+        self._keys: set[str] | None = None
+
+    def reach(self, row: dict, names: set[str]) -> dict:
+        from .reach import chain_reach, global_alignment, global_name_keys
+        if self._keys is None:
+            self._keys = global_name_keys(self.aud)
+        return chain_reach(self.graph, row, global_alignment(self.aud, names, self._keys))
+
+    def row(self, c: dict) -> dict:
+        """The scorer row of one chain, without reach."""
+        return self.aud.chain(c, self.two_step)
+
+    def chain(self, c: dict) -> dict:
+        row = self.row(c)
+        return {**row, "reach": self.reach(row, chain_names(c))}
+
+
+def run(graph, chains: list[dict], passages: dict[str, str], dataset: str, failed=None, two_step=True, version: str = "v1",
+        judge: Judge | None = None) -> dict:
+    if judge is None:
+        judge = Judge(graph, passages, dataset, version, two_step, set(failed or ()))
+    aud = judge.aud
+    rows = [judge.row(c) for c in chains]
     out = {"dataset": dataset, "system": getattr(graph, "system", None), "two_step": two_step,
            "summary": summarize(rows), "gold_link_recovery": aud.gold_link_recovery([c for c in chains if c["status"] == "ok"])}
     if version != "v1":
@@ -366,12 +411,10 @@ def main(argv=None):
         g = G.load_lightrag(a.lightrag_dir or root / ds / "lightrag-official", root / ds / "passages.jsonl")
         ch = CH.musique_chains(root, split) if ds == "musique" else CH.twowiki_chains(root, a.evidences, a.manifest, split)
     text = load_passage_text(root / ds / "passages.jsonl")
-    failed = set(g.passages) - set(g.passage_nodes)     # passages with no extraction at all (K10)
-    res = run(g, ch, text, ds, failed, two_step=not a.direct_only, version=a.scorer)
-    aud = Auditor(g, text, ds, failed, a.scorer)
-    names = {n for c in ch for h in c["hops"] if h.get("a") for n in (h["a"], h["b"])}
-    glob = RE.global_alignment(aud, names)
-    reach = [RE.chain_reach(g, r, glob) for r in res["rows"]]
+    failed = failed_passages(g)     # passages with no extraction at all (K10)
+    judge = Judge(g, text, ds, a.scorer, two_step=not a.direct_only, failed=failed)
+    res = run(g, ch, text, ds, failed, two_step=not a.direct_only, version=a.scorer, judge=judge)
+    reach = [judge.reach(r, chain_names(c)) for r, c in zip(res["rows"], ch)]
     res["report"]["reach"] = RE.summarize(reach)
     res["report"]["split"] = a.split
     res["report"]["passages_without_extraction"] = len(failed)

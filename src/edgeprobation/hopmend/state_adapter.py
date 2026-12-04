@@ -19,15 +19,17 @@ class AdapterError(ValueError):
     pass
 
 
-def state_edge_ids(graph: dict, edge: dict) -> dict[str, str]:
-    """{passage_id: State edge id} for one view edge."""
-    names = {n["node_id"]: n["name"] for n in graph["nodes"]}
+def state_edge_ids(graph: dict, edge: dict, names: dict[str, str] | None = None) -> dict[str, str]:
+    """{passage_id: State edge id} for one view edge. `names` ({node id: name}) may be passed by a caller that loops over many edges."""
+    if names is None:
+        names = {n["node_id"]: n["name"] for n in graph["nodes"]}
     return {pid: extracted_edge_id(names[edge["s"]], edge["rel"], names[edge["o"]], pid) for pid in sorted(set(edge["passage_ids"]))}
 
 
 def state_from_graph(graph: dict) -> State:
     st = State()
     names = {n["node_id"]: n["name"] for n in graph["nodes"]}
+    listed = {n["node_id"]: set(n["passage_ids"]) for n in graph["nodes"]}   # node ids are unique (contract)
     owner: dict[str, str] = {}
     for n in sorted(graph["nodes"], key=lambda x: x["node_id"]):
         st.nodes[n["node_id"]] = {"label": n["name"], "source_passage_ids": sorted(n["passage_ids"])}
@@ -40,9 +42,9 @@ def state_from_graph(graph: dict) -> State:
                     owner[mid] = n["node_id"]
                     st.assignment_log.append({"mention_id": mid, "node_id": n["node_id"], "cause": "LINK"})
     for e in sorted(graph["edges"], key=lambda x: x["edge_id"]):
-        for pid, eid in state_edge_ids(graph, e).items():
+        for pid, eid in state_edge_ids(graph, e, names).items():
             for end in (e["s"], e["o"]):
-                if pid not in next(n for n in graph["nodes"] if n["node_id"] == end)["passage_ids"]:
+                if pid not in listed.get(end, ()):
                     raise AdapterError(f"edge {e['edge_id']!r}: node {end!r} has no mention in passage {pid!r}")
             if eid in st.edges:
                 raise AdapterError(f"edge {e['edge_id']!r} repeats a fact that is already in the State")

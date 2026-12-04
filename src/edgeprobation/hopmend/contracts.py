@@ -136,7 +136,8 @@ SCHEMAS: dict[str, dict] = {
     ]},
     SCHEMA_GRAPH: S(req={
         "schema": ENUM(SCHEMA_GRAPH), "run_id": STR,
-        "nodes": ARR(S(req={"node_id": STR, "name": STR, "aliases": ARR(STR), "passage_ids": ARR(STR)})),
+        "nodes": ARR(S(req={"node_id": STR, "name": STR, "aliases": ARR(STR), "passage_ids": ARR(STR)},
+                       opt={"relation_only_passage_ids": ARR(STR), "type": STR})),
         "edges": ARR(S(req={"edge_id": STR, "s": STR, "o": STR, "rel": STR, "passage_ids": ARR(STR),
                             "status": ENUM("MAIN", "PROBATION", "DEPRECATED")})),
         "passages": ARR(S(req={"passage_id": STR, "title": STR, "text": STR})),
@@ -767,6 +768,10 @@ def _load(given: Path, root_fd: int, allow_synthetic: bool = True) -> Sample:
         for pid in n["passage_ids"]:
             if pid not in passage_ids:
                 raise ContractError("MISSING_REF", f"node {n['node_id']} cites unknown passage {pid}")
+        # passages a node is listed in only for a relation's mentions; the scorer does not count them as membership
+        rel_only = n.get("relation_only_passage_ids", [])
+        if len(set(rel_only)) != len(rel_only) or not set(rel_only) <= set(n["passage_ids"]):
+            raise ContractError("SCHEMA", f"node {n['node_id']}: relation_only_passage_ids must be distinct ids from its passage_ids")
     for e in graph["edges"]:
         for ref in (e["s"], e["o"]):
             if ref not in node_ids:

@@ -138,7 +138,10 @@ it, and the chain and hop it is for) and `merge_nodes` (the node to keep and the
 
 **LightRAG.** Give the working directory. It must hold `graph_chunk_entity_relation.graphml`; `kv_store_entity_chunks.json` is used when
 present. The loader takes the passage ids of a node or an edge from its `file_path` field, so insert each document with its own id as the
-file path (for example `rag.insert(texts, ids=ids, file_paths=ids)`), and use the same ids in the passages file. If the file paths are not
+file path (for example `rag.insert(texts, ids=ids, file_paths=ids)`), and use the same ids in the passages file. LightRAG cuts a long
+`file_path` list (75 entries by default) and marks the cut; the loader then takes the node's full list from `kv_store_entity_chunks.json`.
+A node belongs to the passages that list names, whether or not a relation from that passage touches it, and `hopmend analyze` and the
+chain screens judge chains with that rule and scorer v2, the scorer of the reported LightRAG results. If the file paths are not
 the passage ids, candidates cannot be tied to your passages.
 
 **Any other generator** (HippoRAG 2 OpenIE output, or a graph exported from a database). Write one JSON line per passage:
