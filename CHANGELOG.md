@@ -32,7 +32,7 @@
 | Same build, final (900 chains, 784 scorable) | rows identical 900/900; rows SHA-256 `a68bcf94…` on both sides, equal to the committed rows; 229 connected, 555 broken |
 | Same build, the 101 development hops that people checked | the screen-side scorer reproduces, hop by hop, the scorer judgments the people were compared with; agreement stays 88/101 and the scorer-side link recall 413/434 |
 | Shipped MuSiQue HippoRAG 2 development sample | exported again with this code: `chains.jsonl`, `graph-view.json` and `mapping.json` byte-identical to `samples/musique-dev/sample` |
-| A separate 47-chain LightRAG graph over a software documentation corpus | rows identical chain by chain; 10 connected, 37 broken (the old screen path gave 9 and 38) |
+| A separate 47-chain LightRAG graph over a software documentation corpus (unreviewed silver chains, used only to check that both paths give identical rows) | rows identical chain by chain; 10 connected, 37 broken (the old screen path gave 9 and 38) |
 
 Cost (same machine as the paper's Table 2, same measurement sample, two runs each, alternating, other processes running): time to the
 first verdict 6.9 and 7.2 s (5def600: 7.9 and 7.1 s); apply p50/p95 701/782 and 677/743 ms (701/803 and 653/721 ms); revert 648/702 and

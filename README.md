@@ -1,5 +1,7 @@
 # HopMend
 
+> **Paper version.** The measurements in the NAACL 2027 demo paper were taken at commit `5def600` (tag `naacl2027-submission-v2`). `main` adds later fixes that change no reported result: `hopmend analyze` and the chain screens now use the research scorer's membership rule and scorer v2, so causes on your own LightRAG graph match the audit used in the paper. See [CHANGELOG.md](CHANGELOG.md). To reproduce the paper's Table 2 environment: `git checkout naacl2027-submission-v2`.
+
 ```bash
 git clone https://github.com/wigtn/HopMend-Demo.git
 cd HopMend-Demo
